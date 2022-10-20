@@ -1,0 +1,52 @@
+:root {
+    --bd-purple: #4c0bce;
+    --bd-violet: #712cf9;
+    --bd-accent: #ffe484;
+    --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+    --bd-accent-rgb: 255, 228, 132;
+    --bd-pink-rgb: 214, 51, 132;
+    --bd-teal-rgb: 32, 201, 151;
+    --docsearch-primary-color: var(--bd-violet);
+    --docsearch-logo-color: var(--bd-violet);
+
+
+    --bs-body-bg: #f8fafb;
+}
+
+body{
+    background-color: var(--bs-body-bg);
+}
+
+.bd-navbar {
+    padding: .75rem 0;
+    background-color: #7952b3;
+    background-image: linear-gradient(to bottom, rgba(var(--bd-violet-rgb), 1), rgba(var(--bd-violet-rgb), 0.95));
+    box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%), inset 0 -1px 0 rgb(0 0 0 / 15%);
+}
+
+.bd-navbar .navbar-toggler {
+    padding: 0;
+    border: 0
+}
+
+.bd-navbar .navbar-nav .nav-link {
+    padding-right: .25rem;
+    padding-left: .25rem;
+    color: rgba(255,255,255,0.85)
+}
+
+.bd-navbar .navbar-nav .nav-link:hover,.bd-navbar .navbar-nav .nav-link:focus {
+    color: #fff
+}
+
+.bd-navbar .navbar-nav .nav-link.active {
+    font-weight: 600;
+    color: #fff
+}
+
+
+
+.table > :not(caption) > * > * {
+    border-bottom-width: 1px;
+    padding: 1rem 1.25rem;
+}

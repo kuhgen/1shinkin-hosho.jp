@@ -40,6 +40,12 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+
+        //管理者
+        'administrators' => [
+            'driver' => 'session',
+            'provider' => 'administrators',
+        ],
     ],
 
     /*
@@ -69,6 +75,12 @@ return [
         //     'driver' => 'database',
         //     'table' => 'users',
         // ],
+
+        //管理者
+        'administrators' => [
+            'driver' => 'eloquent',
+            'model' => \App\Models\Administrator::class,
+        ]
     ],
 
     /*

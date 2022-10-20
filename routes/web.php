@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Admin;
 
 /*
 |--------------------------------------------------------------------------
@@ -15,4 +16,19 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
+});
+
+//管理者
+Route::prefix('admin')->group(function(){
+    
+    Route::get('/login', [Admin\LoginController::class, 'index']);
+    Route::post('/login', [Admin\LoginController::class, 'login'])->name('admin.login');
+
+});
+
+Route::prefix('admin')->middleware('auth:administrators')->group(function(){
+
+    Route::get('/', [Admin\IndexController::class, 'index'])->name('admin');
+    Route::get('/logout', [Admin\LoginController::class, 'logout']);
+
 });
