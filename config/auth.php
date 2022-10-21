@@ -46,6 +46,12 @@ return [
             'driver' => 'session',
             'provider' => 'administrators',
         ],
+
+        //ユーザー
+        'users' => [
+            'driver' => 'session',
+            'provider' => 'users'
+        ]
     ],
 
     /*

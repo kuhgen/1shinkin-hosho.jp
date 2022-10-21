@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin;
+use App\Http\Controllers\User;
 
 /*
 |--------------------------------------------------------------------------
@@ -32,3 +33,11 @@ Route::prefix('admin')->middleware('auth:administrators')->group(function(){
     Route::get('/logout', [Admin\LoginController::class, 'logout']);
 
 });
+
+// ユーザー
+Route::get('login', [User\LoginController::class, 'index']);
+Route::post('login', [User\LoginController::class, 'login'])->name('login');
+Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
+
+Route::get('/', [User\IndexController::class, 'index'])
+    ->middleware('auth.user:users')->name('index');
