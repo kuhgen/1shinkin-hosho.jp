@@ -16,7 +16,7 @@
           <a class="nav-link p-2" href="">信用金庫一覧（削除分込み）</a>
         </li>
         <li class="nav-item col-6 col-md-auto">
-          <a class="nav-link p-2" href="">新規作成</a>
+          <a class="nav-link p-2" href="{{ route('admin.users.create') }}">新規作成</a>
         </li>
         <li class="nav-item col-6 col-md-auto">
           <a class="nav-link p-2" href="">金融コード一覧</a>

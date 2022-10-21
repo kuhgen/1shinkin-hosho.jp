@@ -1,5 +1,11 @@
 <x-app-layout>
 
+    @if (session('message'))
+        <div class="alert alert-danger" role="alert">
+            <p class="mb-0">{{ session('message') }}</p>
+        </div>
+    @endif
+
     <div class="table-responsive">
         <table class="table bg-white">
             <thead>
