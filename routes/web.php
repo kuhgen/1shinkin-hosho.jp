@@ -30,6 +30,7 @@ Route::prefix('admin')->group(function(){
 Route::prefix('admin')->middleware('auth:administrators')->group(function(){
 
     Route::get('/', [Admin\IndexController::class, 'index'])->name('admin');
+    Route::get('/users', [Admin\UserController::class, 'index'])->name('admin.users.index');
     Route::get('/logout', [Admin\LoginController::class, 'logout']);
 
 });
