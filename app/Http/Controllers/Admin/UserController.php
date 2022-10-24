@@ -11,10 +11,14 @@ use App\Models\User;
 
 class UserController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
+        $with_trashed = $request->withTrashed;
+        $users = $with_trashed ? User::withTrashed()->orderBy('bank_code', 'asc') : User::orderBy('bank_code', 'asc');
+       
+
         return view('admin.users.index', [
-            'users' => User::paginate(20)
+            'users' => $users->paginate(20)
         ]);
     }
     
@@ -74,8 +78,11 @@ class UserController extends Controller
 
     }
     
-    public function destroy($id)
+    public function destroy(User $user)
     {
-        
+        $user->delete();
+        return redirect()->route('admin.users.index')->with([
+            'message' => '削除しました',
+        ]);
     }
 }

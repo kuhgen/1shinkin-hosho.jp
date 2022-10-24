@@ -19,14 +19,26 @@
             </thead>
             <tbody>
                 @foreach ($users as $user)
-                    <tr>
+                    @php
+                        $deleted = $user->deleted_at ? 1 : 0;    
+                    @endphp
+                    <tr class="{{ $deleted ? 'bg-light text-muted' : '' }}">
                         <td class="text-center">{{ $user->bank_name}}</td>
                         <td class="text-center">{{ $user->bank_code}}</td>
                         <td class="text-center">{{ $user->user_id }}</td>
                         <td class="text-center">********</td>
                         <td class="text-center">
-                            <a href="{{ route('admin.users.edit', $user) }}"
-                            class="btn btn-outline-primary text-nowrap">編集</a>
+                            @if( !$deleted )
+                                <div class="d-flex justify-content-center">
+                                    <a href="{{ route('admin.users.edit', $user) }}"
+                                    class="btn btn-outline-primary text-nowrap mx-2">編集</a>
+                                    <form action="{{ route('admin.users.destroy', $user ) }}" class="mx-2" method="POST" onsubmit="return confirm('本当に削除しますか？')">
+                                        @csrf
+                                        @method('delete')
+                                        <button type="submit" class="btn btn-outline-primary text-nowrap">削除</button>
+                                    </form>
+                                </div>
+                            @endif
                         </td>
                     </tr>
                 @endforeach

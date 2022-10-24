@@ -35,6 +35,7 @@ Route::prefix('admin')->middleware('auth:administrators')->group(function(){
     Route::post('/users/store', [Admin\UserController::class, 'store'])->name('admin.users.store');
     Route::get('/users/{user}/edit', [Admin\UserController::class, 'edit'])->name('admin.users.edit');
     Route::patch('/users/{user}/update', [Admin\UserController::class, 'update'])->name('admin.users.update');
+    Route::delete('users/{user}/delete', [Admin\UserController::class, 'destroy'])->name('admin.users.destroy');
 
     Route::get('/logout', [Admin\LoginController::class, 'logout']);
 

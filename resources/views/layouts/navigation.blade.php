@@ -13,7 +13,7 @@
           <a class="nav-link p-2" href="{{ route('admin.users.index') }}">信用金庫一覧</a>
         </li>
         <li class="nav-item col-6 col-md-auto">
-          <a class="nav-link p-2" href="">信用金庫一覧（削除分込み）</a>
+          <a class="nav-link p-2" href="{{ route('admin.users.index', ['withTrashed'=> '1' ]) }}">信用金庫一覧（削除分込み）</a>
         </li>
         <li class="nav-item col-6 col-md-auto">
           <a class="nav-link p-2" href="{{ route('admin.users.create') }}">新規作成</a>

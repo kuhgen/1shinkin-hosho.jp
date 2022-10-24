@@ -20,6 +20,7 @@ return new class extends Migration
             $table->string('bank_name');
             $table->string('bank_code')->unique();
             $table->timestamps();
+            $table->softDeletes();
         });
     }
 
