@@ -10,11 +10,11 @@
         <table class="table bg-white">
             <thead>
                 <tr>
-                    <th class="text-center">信用金庫名</th>
-                    <th class="text-center">金融コード</th>
-                    <th class="text-center">ユーザID</th>
-                    <th class="text-center">パスワード</th>
-                    <th class="text-center"></th>
+                    <th class="text-center py-3">信用金庫名</th>
+                    <th class="text-center py-3">金融コード</th>
+                    <th class="text-center py-3">ユーザID</th>
+                    <th class="text-center py-3">パスワード</th>
+                    <th class="text-center py-3"></th>
                 </tr>
             </thead>
             <tbody>
@@ -23,13 +23,13 @@
                         $deleted = $user->deleted_at ? 1 : 0;    
                     @endphp
                     <tr class="{{ $deleted ? 'bg-light text-muted' : '' }}">
-                        <td class="text-center">{{ $user->bank_name}}</td>
-                        <td class="text-center">{{ $user->bank_code}}</td>
-                        <td class="text-center">{{ $user->user_id }}</td>
-                        <td class="text-center">********</td>
+                        <td class="text-center align-middle">{{ $user->bank_name}}</td>
+                        <td class="text-center align-middle">{{ $user->bank_code}}</td>
+                        <td class="text-center align-middle">{{ $user->user_id }}</td>
+                        <td class="text-center align-middle">********</td>
                         <td class="text-center">
                             @if( !$deleted )
-                                <div class="d-flex justify-content-center">
+                                <div class="d-flex justify-content-end">
                                     <a href="{{ route('admin.users.edit', $user) }}"
                                     class="btn btn-outline-primary text-nowrap mx-2">編集</a>
                                     <form action="{{ route('admin.users.destroy', $user ) }}" class="mx-2" method="POST" onsubmit="return confirm('本当に削除しますか？')">
@@ -37,6 +37,10 @@
                                         @method('delete')
                                         <button type="submit" class="btn btn-outline-primary text-nowrap">削除</button>
                                     </form>
+                                </div>
+                            @else
+                                <div class="d-flex justify-content-end">
+                                    <span class="mx-2 py-2">削除済</span>
                                 </div>
                             @endif
                         </td>
