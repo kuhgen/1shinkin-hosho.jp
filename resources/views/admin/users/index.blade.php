@@ -1,4 +1,22 @@
 <x-app-layout>
+    
+   
+        <div class="d-flex align-items-md-center justify-content-end my-5">
+            <div class="row">
+                <div class="col-auto ms-auto">
+                    <form class="" action="{{ route('admin.users.index') }}" method="get">
+                        <div class="input-group">
+                            <input name="bank_code" value="{{ $bank_code }}" type="text" class="form-control" placeholder="金融コード">
+                            <button class="btn btn-primary" type="submit">検索</button>
+                            @if(Request::get('withTrashed'))
+                            <input type="hidden" name="withTrashed" value="1">
+                            @endif
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
 
     @if (session('message'))
         <div class="alert alert-danger" role="alert">
