@@ -4,7 +4,9 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\StoreUserRequest;
+use App\Http\Requests\UpdateUserRequest;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Hash;
 use App\Models\User;
 
 class UserController extends Controller
@@ -34,7 +36,7 @@ class UserController extends Controller
         $user->bank_name = $bank_name;
         $user->bank_code = $bank_code;
         $user->user_id = $user_id;
-        $user->password = $password;
+        $user->password = Hash::make($password);
 
         $user->save();
 
@@ -48,13 +50,27 @@ class UserController extends Controller
 
     }
 
-    public function edit($id)
+    public function edit(User $user)
     {
-
+        return view('admin.users.edit', [
+            'user' => $user,
+        ]);
     }
 
-    public function update(Request $request, $id)
-    {
+    public function update(UpdateUserRequest $request, User $user)
+    {   
+
+        $bank_name = $request->input('bank_name');
+        // Laravel は空文字列の場合はnullを代入する
+        $password = $request->input('password');
+
+        $user->bank_name = $bank_name;
+        $user->password = !is_null($password) ? Hash::make($password) : $user->password;
+
+        $user->save();
+        return redirect()->route('admin.users.index')->with([
+            'message' => '更新しました',
+        ]);
 
     }
     

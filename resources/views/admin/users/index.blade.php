@@ -14,6 +14,7 @@
                     <th class="text-center">金融コード</th>
                     <th class="text-center">ユーザID</th>
                     <th class="text-center">パスワード</th>
+                    <th class="text-center"></th>
                 </tr>
             </thead>
             <tbody>
@@ -23,6 +24,10 @@
                         <td class="text-center">{{ $user->bank_code}}</td>
                         <td class="text-center">{{ $user->user_id }}</td>
                         <td class="text-center">********</td>
+                        <td class="text-center">
+                            <a href="{{ route('admin.users.edit', $user) }}"
+                            class="btn btn-outline-primary text-nowrap">編集</a>
+                        </td>
                     </tr>
                 @endforeach
             </tbody>

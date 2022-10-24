@@ -155,7 +155,8 @@ return [
 
     'attributes' => [
         'bank_code' => '金融コード',
-        'bank_name' => '信用金庫名'
+        'bank_name' => '信用金庫名',
+        'password' => 'パスワード'
     ],
 
 ];
