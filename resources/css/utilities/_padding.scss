@@ -1,0 +1,112 @@
+.padding-top-0px {
+  padding-top: 0 !important;
+}
+.padding-bottom-0px {
+  padding-bottom: 0 !important;
+}
+.padding-vert-0px {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+.padding-right-0px {
+  padding-right: 0 !important;
+}
+@include media-breakpoint-up(medium) {
+  .medium-padding-right-0px {
+    padding-right: 0 !important;
+  }
+}
+.padding-left-0px {
+  padding-left: 0 !important;
+}
+@include media-breakpoint-up(medium) {
+  .medium-padding-left-0px {
+    padding-left: 0 !important;
+  }
+}
+
+@include media-breakpoint-up(medium) {
+  .medium-padding-horizon-0px {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+  }
+}
+
+@include media-breakpoint-up(large) {
+  .large-padding-horizon-0px {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+  }
+}
+
+@for $i from 1 through 20 {
+  .padding-vert-#{$i*5}px {
+    padding-top: #{$i * 5}px;
+    padding-bottom: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 20 {
+    .medium-padding-vert-#{$i*5}px {
+      padding-top: #{$i * 5}px;
+      padding-bottom: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 20 {
+    .large-padding-vert-#{$i*5}px {
+      padding-top: #{$i * 5}px;
+      padding-bottom: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 20 {
+  .padding-horizon-#{$i*5}px {
+    padding-left: #{$i * 5}px;
+    padding-right: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 20 {
+    .medium-padding-horizon-#{$i*5}px {
+      padding-left: #{$i * 5}px;
+      padding-right: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 20 {
+    .large-padding-horizon-#{$i*5}px {
+      padding-left: #{$i * 5}px;
+      padding-right: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 20 {
+  .padding-right-#{$i*5}px {
+    padding-right: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 20 {
+    .large-padding-right-#{$i*5}px {
+      padding-right: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 20 {
+  .padding-left-#{$i*5}px {
+    padding-left: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 20 {
+    .large-padding-left-#{$i*5}px {
+      padding-left: #{$i * 5}px;
+    }
+  }
+}

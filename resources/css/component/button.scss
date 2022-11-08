@@ -1,0 +1,94 @@
+.component-button{
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    @include media-breakpoint-up(large) {
+        border-radius: 10px;
+        min-width: 200px;
+    }
+}
+.component-button--primary{
+    background-color: #F3830A;
+    color: #ffffff;
+    border: solid 2px #F3830A;
+    border-bottom: none;
+    box-shadow: 0px 4px #CB6900;
+    @include media-breakpoint-up(large) {
+        box-shadow: 0px 5px #CB6900;
+    }
+    &:hover,
+    &:active{
+        background-color: #ffffff;
+        color: #F3830A;
+    }
+}
+
+.component-button--secondary{
+    background-color: #0090D8;
+    color: #ffffff;
+    border: solid 2px #0090D8;
+    border-bottom: none;
+    box-shadow: 0px 4px #0372AA;
+    @include media-breakpoint-up(large) {
+        box-shadow: 0px 5px #0372AA;
+    }
+    &:hover,
+    &:active{
+        background-color: #ffffff;
+        color: #0090D8;
+    }
+}
+
+
+.component-button--tertiary{
+    background-color: #ffffff;
+    color: #F3830A;
+    border: solid 2px #F3830A;
+    border-bottom: none;
+    box-shadow: 0px 4px #F3830A;
+    @include media-breakpoint-up(large) {
+        box-shadow: 0px 5px #F3830A;
+    }
+    &:hover,
+    &:active{
+        background-color: #ffebd5;
+        color: #F3830A;
+    }
+}
+
+.component-button-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    min-height: 45px;
+    padding: 0 1.75em;
+    @include media-breakpoint-up(large) {
+        min-height: 60px;
+        padding: 0 3em;
+    }
+}
+.component-button-text{
+    font-weight: 500;
+    font-size: 14px;
+    @include media-breakpoint-up(large) {
+        font-size: 18px;
+    }
+}
+.component-button-icon-svg{
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0.5em;
+    margin: auto;
+    fill: currentColor;
+    @include media-breakpoint-up(large) {
+        width: 20px;
+        height: 20px;
+        right: 1em;
+    }
+}

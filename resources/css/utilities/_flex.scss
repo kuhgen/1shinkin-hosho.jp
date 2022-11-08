@@ -1,0 +1,107 @@
+.flex-wrap-nowrap {
+  flex-wrap: nowrap;
+}
+.flex-wrap-wrap {
+  flex-wrap: wrap;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-flex-end {
+  justify-content: flex-end;
+}
+.justify-content-space-between {
+  justify-content: space-between;
+}
+.justify-content-space-around {
+  justify-content: space-around;
+}
+.justify-content-space-evenly {
+  justify-content: space-evenly;
+}
+.align-items-center {
+  align-items: center;
+}
+.align-items-flex-start {
+  align-items: flex-start;
+}
+.align-items-flex-end {
+  align-items: flex-end;
+}
+.align-self-stretch {
+  align-self: stretch;
+}
+.flex-direction-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-direction-column {
+  flex-direction: column;
+}
+.flex-direction-column-reverse {
+  flex-direction: column-reverse;
+}
+.flex-auto {
+  flex: 0 0 auto;
+}
+.flex-shrink {
+  flex: 0 1 0px;
+}
+.flex-grow {
+  flex: 1 0 0px;
+}
+@include media-breakpoint-up(medium) {
+  .medium-justify-content-flex-start {
+    justify-content: flex-start;
+  }
+  .medium-flex-direction-column {
+    flex-direction: column;
+  }
+  .medium-flex-direction-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .medium-align-items-center {
+    align-items: center;
+  }
+}
+
+@include media-breakpoint-up(medium) {
+  .medium-justify-content-flex-start {
+    justify-content: flex-start;
+  }
+  .medium-flex-direction-column {
+    flex-direction: column;
+  }
+  .medium-flex-direction-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .medium-align-items-center {
+    align-items: center;
+  }
+  .medium-flex-direction-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .medium-justify-content-center {
+    justify-content: center;
+  }
+}
+
+@include media-breakpoint-up(large) {
+  .large-justify-content-flex-start {
+    justify-content: flex-start;
+  }
+  .large-flex-direction-column {
+    flex-direction: column;
+  }
+  .large-flex-direction-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .large-align-items-center {
+    align-items: center;
+  }
+  .large-flex-direction-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .large-justify-content-center {
+    justify-content: center;
+  }
+}

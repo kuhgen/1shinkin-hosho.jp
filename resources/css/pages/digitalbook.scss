@@ -1,0 +1,15 @@
+/*
+*/
+.digitalbook-thumbnail{
+    display: block;
+    max-width: 60px;
+    @include media-breakpoint-up(large) {
+        max-width: 160px;
+    }
+}
+.digitalbook-thumbnail img{
+    vertical-align: bottom;
+}
+// .digitalbook-thumbnail:hover{
+//     box-shadow: 0 0 0.15rem 0.25rem rgba($color: #64d0ff, $alpha: 0.6);
+// }

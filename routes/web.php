@@ -15,9 +15,9 @@ use App\Http\Controllers\User;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+// Route::get('/', function () {
+//     return view('welcome');
+// });
 
 //管理者
 Route::prefix('admin')->group(function(){
@@ -46,5 +46,21 @@ Route::get('login', [User\LoginController::class, 'index']);
 Route::post('login', [User\LoginController::class, 'login'])->name('login');
 Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 
-Route::get('/', [User\IndexController::class, 'index'])
-    ->middleware('auth.user:users')->name('index');
+// Route::get('/', [User\IndexController::class, 'index'])
+//     ->middleware('auth.user:users')->name('index');
+
+Route::middleware('auth.user:users')->group( function() {
+
+    Route::get('/', [User\IndexController::class, 'index'])->name('index');
+    
+    Route::get('/simulation', function(){
+        return view('simulation.index');
+    })->name('simulation.index');
+    Route::get('/digitalbook/faq', function(){
+        return view('digitalbook.faq');
+    })->name('digitalbook.faq');
+    Route::get('/digitalbook/guideline', function(){
+        return view('digitalbook.guideline');
+    })->name('digitalbook.guideline');
+
+});

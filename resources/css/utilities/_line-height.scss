@@ -1,0 +1,101 @@
+.line-height-inherit {
+  line-height: inherit;
+}
+.line-height-none {
+  line-height: 1;
+}
+.line-height-2xtight {
+  line-height: 1.2;
+}
+.line-height-xtight {
+  line-height: 1.4;
+}
+.line-height-tight {
+  line-height: 1.6;
+}
+.line-height-normal {
+  line-height: 1.8;
+}
+.line-height-loose {
+  line-height: 2;
+}
+.line-height-xloose {
+  line-height: 2.2;
+}
+.line-height-2xloose {
+  line-height: 2.4;
+}
+.line-height-3xloose {
+  line-height: 2.6;
+}
+@include media-breakpoint-up(medium) {
+  .medium-line-height-inherit {
+    line-height: inherit;
+  }
+  .medium-line-height-none {
+    line-height: 1;
+  }
+  .medium-line-height-2xtight {
+    line-height: 1.2;
+  }
+  .medium-line-height-xtight {
+    line-height: 1.2;
+  }
+  .medium-line-height-tight {
+    line-height: 1.6;
+  }
+  .medium-line-height-normal {
+    line-height: 1.8;
+  }
+  .medium-line-height-loose {
+    line-height: 2;
+  }
+  .medium-line-height-xloose {
+    line-height: 2.2;
+  }
+  .medium-line-height-2xloose {
+    line-height: 2.4;
+  }
+  .medium-line-height-3xloose {
+    line-height: 2.6;
+  }
+}
+
+@include media-breakpoint-up(large) {
+  .large-line-height-inherit {
+    line-height: inherit;
+  }
+  .large-line-height-none {
+    line-height: 1;
+  }
+  .large-line-height-2xtight {
+    line-height: 1.2;
+  }
+  .large-line-height-xtight {
+    line-height: 1.4;
+  }
+  .large-line-height-tight {
+    line-height: 1.6;
+  }
+  .large-line-height-normal {
+    line-height: 1.8;
+  }
+  .large-line-height-loose {
+    line-height: 2;
+  }
+  .large-line-height-xloose {
+    line-height: 2.2;
+  }
+  .large-line-height-2xloose {
+    line-height: 2.4;
+  }
+  .large-line-height-3xloose {
+    line-height: 2.6;
+  }
+  .large-line-height-4xloose {
+    line-height: 2.8;
+  }
+  .large-line-height-5xloose {
+    line-height: 3.0;
+  }
+}

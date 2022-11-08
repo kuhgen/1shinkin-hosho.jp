@@ -1,0 +1,25 @@
+.component-headerB01{
+    padding: 0.8em 0;
+    position: relative;
+}
+.component-headerB01:after{
+    content: "";
+    display: block;
+    background-color: #333333;
+    height: 1px;
+    border-radius: 1px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    @include media-breakpoint-up(large) {
+        height: 2px;
+    }
+}
+.component-headerB01-heading{
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    @include media-breakpoint-up(large) {
+        font-size: 24px;
+    }
+}

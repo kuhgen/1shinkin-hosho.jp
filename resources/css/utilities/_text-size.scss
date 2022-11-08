@@ -1,0 +1,45 @@
+@use 'sass:math';
+
+$font-size-base: 16;
+$text-sizes: (
+  2xsmall:  10,
+  xsmall:   12,
+  small:    14,
+  medium:   16,
+  large:    18,
+  xlarge:   20,
+  2xlarge:  22,
+  3xlarge:  24,
+  4xlarge:  26,
+  5xlarge:  28,
+  6xlarge:  30,
+  7xlarge:  32,
+  8xlarge:  34,
+  9xlarge:  36,
+  10xlarge: 38,
+);
+
+@each $key, $value in $text-sizes {
+    .text-#{$key} {
+      font-size: #{ math.div($value, $font-size-base) }rem;
+    }
+}
+
+@include media-breakpoint-up(medium) {
+  @each $key, $value in $text-sizes {
+    .medium-text-#{$key} {
+      font-size: #{ math.div($value, $font-size-base) }rem;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @each $key, $value in $text-sizes {
+    .large-text-#{$key} {
+      font-size: #{ math.div($value, $font-size-base) }rem;
+    }
+  }
+}
+
+
+
+

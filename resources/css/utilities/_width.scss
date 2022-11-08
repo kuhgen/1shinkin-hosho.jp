@@ -1,0 +1,46 @@
+@use 'sass:math';
+
+@for $i from 1 through 60 {
+  .width-#{$i*5}px {
+    width: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 40 {
+    .medium-width-#{$i*5}px {
+      width: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 40 {
+    .large-width-#{$i*5}px {
+      width: #{$i * 5}px;
+    }
+  }
+  @for $i from 1 through 20 {
+    .large-width-#{$i*50}px {
+      width: #{$i * 50}px;
+    }
+  }
+}
+
+@for $i from 1 through 12 {
+  .width-#{$i}of12 {
+    width: math.percentage(math.div($i, 12));
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 12 {
+    .medium-width-#{$i}of12 {
+      width: math.percentage(math.div($i, 12));
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 12 {
+    .large-width-#{$i}of12 {
+      width: math.percentage(math.div($i, 12));
+    }
+  }
+}

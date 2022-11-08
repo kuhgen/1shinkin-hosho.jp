@@ -1,0 +1,219 @@
+.margin-top-0px {
+  margin-top: 0 !important;
+}
+
+.margin-bottom-0px {
+  margin-bottom: 0 !important;
+}
+
+.margin-vert-0px {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.margin-right-0px {
+  margin-right: 0 !important;
+}
+
+.margin-left-0px {
+  margin-left: 0 !important;
+}
+
+.margin-right-auto {
+  margin-right: auto !important;
+}
+
+.margin-left-auto {
+  margin-left: auto !important;
+}
+
+.margin-horizon-auto {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+@include media-breakpoint-up(medium) {
+  .medium-margin-top-0px {
+    margin-top: 0 !important;
+  }
+  .medium-margin-bottom-0px {
+    margin-bottom: 0 !important;
+  }
+  .medium-margin-vert-0px {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+  .medium-margin-right-auto {
+    margin-right: auto !important;
+  }
+  .medium-margin-right-0px {
+    margin-right: 0 !important;
+  }
+  .medium-margin-left-auto {
+    margin-left: auto !important;
+  }
+  .medium-margin-left-0px {
+    margin-left: 0px !important;
+  }
+}
+
+@include media-breakpoint-up(large) {
+  .large-margin-top-0px {
+    margin-top: 0 !important;
+  }
+  .large-margin-bottom-0px {
+    margin-bottom: 0 !important;
+  }
+  .large-margin-vert-0px {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+  .large-margin-horizon-0px {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+  .large-margin-horizon-auto {
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+  .large-margin-right-0px {
+    margin-right: 0 !important;
+  }
+  .large-margin-left-0px {
+    margin-left: 0 !important;
+  }
+  .large-margin-left-auto {
+    margin-left: auto !important;
+  }
+  .large-margin-right-auto {
+    margin-right: auto !important;
+  }
+}
+
+@for $i from 1 through 30 {
+  .margin-vert-#{$i*5}px {
+    margin-top: #{$i * 5}px;
+    margin-bottom: #{$i * 5}px;
+  }
+}
+
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-vert-#{$i*5}px {
+      margin-top: #{$i * 5}px;
+      margin-bottom: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-vert-#{$i*5}px {
+      margin-top: #{$i * 5}px;
+      margin-bottom: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 30 {
+  .margin-horizon-#{$i*5}px {
+    margin-left: #{$i * 5}px;
+    margin-right: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-horizon-#{$i*5}px {
+      margin-left: #{$i * 5}px;
+      margin-right: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-horizon-#{$i*5}px {
+      margin-left: #{$i * 5}px;
+      margin-right: #{$i * 5}px;
+    }
+  }
+}
+
+
+@for $i from 1 through 30 {
+  .margin-top-#{$i*5}px {
+    margin-top: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-top-#{$i*5}px {
+      margin-top: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-top-#{$i*5}px {
+      margin-top: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 30 {
+  .margin-bottom-#{$i*5}px {
+    margin-bottom: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-bottom-#{$i*5}px {
+      margin-bottom: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-bottom-#{$i*5}px {
+      margin-bottom: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 30 {
+  .margin-right-#{$i*5}px {
+    margin-right: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-right-#{$i*5}px {
+      margin-right: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-right-#{$i*5}px {
+      margin-right: #{$i * 5}px;
+    }
+  }
+}
+
+@for $i from 1 through 30 {
+  .margin-left-#{$i*5}px {
+    margin-left: #{$i * 5}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 30 {
+    .medium-margin-left-#{$i*5}px {
+      margin-left: #{$i * 5}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 30 {
+    .large-margin-left-#{$i*5}px {
+      margin-left: #{$i * 5}px;
+    }
+  }
+}

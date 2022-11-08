@@ -1,0 +1,30 @@
+.component-scrollup-button{
+    position: fixed;
+    right: 10px;
+    bottom:  15px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    width: 60px;
+    height: 60px;
+    background-color: #fff;
+    border-radius: 9999px;
+    @include media-breakpoint-up(large) {
+        bottom:  40px;
+        right: 40px;
+        width: 70px;
+        height: 70px;
+    }
+}
+
+.component-scrollup-button{
+    transition: all 0.1s linear;
+    opacity: 0;
+    pointer-events: none;
+    
+}
+.component-scrollup-button.in{
+    opacity: 1;
+    pointer-events: auto;
+
+}

@@ -1,0 +1,117 @@
+@use "../vendor/normalize.css";
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+}
+body {
+    font-family: $body-font-family;
+    color: $body-font-color;
+    line-height: 1.5;
+    font-size: calc(14/16*1rem);
+    @include media-breakpoint-up(large) {
+        font-size: 1rem;
+    }
+}
+
+%heading {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+h1 {
+    @extend %heading;
+}
+
+h2 {
+    @extend %heading;
+}
+
+h3 {
+    @extend %heading;
+}
+
+h4 {
+    @extend %heading;
+}
+
+h5 {
+    @extend %heading;
+}
+
+input{
+    background-color: #F5F5F5;
+    border: none;
+    padding: 0.75em;
+    border-color: #F5F5F5;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 0.5em;
+    transition: box-shadow 0.1s linear;
+}
+input:focus{
+    color: #212529;
+    outline: 0;
+    box-shadow: 0 0 0 2px #BFBEBE;
+}
+input::placeholder{
+    color: #E0E0E0;
+}
+
+input[type="radio"]{
+    display: none;
+}
+input[type="radio"] + label{
+    cursor: pointer;
+    display: inline-block;
+}
+input[type="radio"] + label .radio{
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-color: #ffffff;
+    border-radius: 99px;
+    border: solid 2px #E0E0E0;
+    position: relative;
+    vertical-align: middle;
+    margin-right: 0.75em;
+    @include media-breakpoint-up(large) {
+        width: 24px;
+        height: 24px;
+    }
+}
+input[type="radio"] + label:hover .radio::after{
+    // width: 12px;
+    // height: 12px;
+    // background-color: #E0E0E0;
+}
+
+
+input[type="radio"] + label .radio::after{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 0px;
+    height: 0px;
+    background-color: #F3830A;
+    border-radius: 99px;
+    transition: all 0.15s cubic-bezier(0, 0, 0.2, 1);
+    background-color: #ffffff;
+    background-color: #ffebd5;
+}
+input[type="radio"]:checked + label .radio{
+    //border: solid 2px #F3830A;
+}
+input[type="radio"]:checked + label .radio::after{
+    width: 12px;
+    height: 12px;
+    background-color: #F3830A;
+}

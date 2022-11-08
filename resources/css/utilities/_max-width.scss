@@ -1,0 +1,19 @@
+@for $i from 1 through 20 {
+  .max-width-#{$i*10}px {
+    max-width: #{$i * 10}px;
+  }
+}
+@include media-breakpoint-up(medium) {
+  @for $i from 1 through 20 {
+    .medium-max-width-#{$i*50}px {
+      max-width: #{$i * 50}px;
+    }
+  }
+}
+@include media-breakpoint-up(large) {
+  @for $i from 1 through 20 {
+    .large-max-width-#{$i*50}px {
+      max-width: #{$i * 50}px;
+    }
+  }
+}
