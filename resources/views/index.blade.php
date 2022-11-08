@@ -72,7 +72,7 @@
                                         </div>
                                         <div class="flex-grow ">
                                             <p class="text-weight-500 text-xsmall large-text-large margin-vert-0px">
-                                                個人向けローン保証制度Q&A集、消費者ローン代位弁済請求の手続きのデジタルブックを掲載しています。</p>
+                                                個人向けローン保証制度Q&A集、消費者ローン代位弁済請求の手続のデジタルブックを掲載しています。</p>
                                         </div>
                                     </div>
                                 </div>

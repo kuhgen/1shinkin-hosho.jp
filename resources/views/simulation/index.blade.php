@@ -2,7 +2,7 @@
     <div class="container">
         <div class="margin-vert-25px large-margin-vert-55px">
             <x-header-a text="住宅ローン保証料シミュレーション（一括払型）"></x-header-a>
-            <p class="large-text-xlarge large-margin-vert-40px">ご希望の保証金額と保証期間を入力し、返済方法を選択のうえ、計算をクリックしてください。<br>
+            <p class="large-text-xlarge large-margin-vert-40px">保証金額と保証期間を入力し、返済方法を選択のうえ、計算をクリックしてください。<br>
                 住宅ローン各プランの一括払型保証料を試算できます。</p>
         </div>
 

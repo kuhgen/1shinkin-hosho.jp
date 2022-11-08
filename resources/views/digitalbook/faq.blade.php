@@ -62,12 +62,12 @@
             </div>
         </div>
         <div class="margin-vert-50px large-margin-vert-100px">
-            <h3 class="large-text-3xlarge margin-vert-20px large-margin-vert-35px">消費者ローン<br>代位弁済請求の手続き</h3>
+            <h3 class="large-text-3xlarge margin-vert-20px large-margin-vert-35px">消費者ローン<br>代位弁済請求の手続</h3>
             <div class="row-gutter-0px large-row-gutter-50px">
                 @php
                     $books = [
                         [
-                            'title' => '消費者ローン<br>代位弁済請求の手続き',
+                            'title' => '消費者ローン<br>代位弁済請求の手続',
                             'thumbnail' => '5.png',
                             'href' => 'https://1shinkin-hosho.jp/',
                             'edition' => '2023年4月3日　第6版',
