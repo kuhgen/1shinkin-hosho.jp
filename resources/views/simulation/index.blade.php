@@ -21,7 +21,7 @@
                                     class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px large-margin-right-60px">
                                     <div><span class="large-text-xlarge text-weight-500">保証金額</span></div>
                                     <div class="margin-left-auto"> <input type="text"
-                                            class="large-text-3xlarge text-weight-500 text-right" style="width: 7.0em;" v-model="guaranteedAmount">
+                                            class="large-text-3xlarge text-weight-500 text-right" style="width: 7.0em;" v-model="guaranteedAmount" inputmode="numeric">
                                         <span
                                             class="large-text-xlarge text-weight-500 margin-horizon-10px large-margin-horizon-15px">万円</span>
                                     </div>
@@ -43,11 +43,11 @@
                                     <div><span class="large-text-xlarge text-weight-500">保証期間</span></div>
                                     <div class="margin-left-auto"> <input type="text"
                                             class="large-text-3xlarge text-weight-500 text-center"
-                                            style="width: 4.0em;" v-model="guaranteeYear">
+                                            style="width: 4.0em;" v-model="guaranteeYear" inputmode="numeric">
                                         <span
                                             class="large-text-xlarge text-weight-500 margin-horizon-10px large-margin-horizon-15px">年</span>
                                         <input type="text" class="large-text-3xlarge text-weight-500 text-center"
-                                            style="width: 4.0em;" v-model="guaranteeMonth"> <span
+                                            style="width: 4.0em;" v-model="guaranteeMonth" inputmode="numeric"> <span
                                             class="large-text-xlarge text-weight-500 margin-horizon-10px large-margin-horizon-15px">ヶ月</span>
                                     </div>
                                 </div>
