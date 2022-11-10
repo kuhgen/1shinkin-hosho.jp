@@ -23,7 +23,7 @@
                             'edition' => '2023年1月　一部改正',
                         ],
                         [
-                            'title' => '保証料の返戻、保証料・保証残高の登録',
+                            'title' => '保証料の返戻、<br>保証料・保証残高の登録',
                             'thumbnail' => '3.png',
                             'href' => 'https://1shinkin-hosho.jp/',
                             'edition' => '平成31年2月　一部改正',
@@ -38,12 +38,12 @@
                 @endphp
                 @foreach ($books as $book)
                     <div class="col-12of12 large-col-6of12 margin-vert-20px large-margin-vert-40px margin-top-0px">
-                        <x-card>
+                        <x-card element='anchor' href="{{ $book['href'] }}" target="_blank">
                             <div class="display-flex">
-                                <div class="margin-right-20px large-margin-right-40px"><a href="{{ $book['href'] }}"
+                                <div class="margin-right-20px large-margin-right-40px"><span
                                         class="digitalbook-thumbnail"><img
-                                            src="/static_assets/images/digitalbook/guideline/{{ $book['thumbnail'] }}"
-                                            alt="" srcset="" class="img-responsive"></a></div>
+                                            src="/static_assets/images/digitalbook/faq/{{ $book['thumbnail'] }}"
+                                            alt="" srcset="" class="img-responsive"></span></div>
                                 <div class="display-flex justify-content-space-between flex-direction-column flex-grow">
                                     <div class="display-flex align-items-center flex-grow">
                                         <p class="large-text-3xlarge text-weight-500">{!! $book['title'] !!}</p>
@@ -76,12 +76,12 @@
                 @endphp
                 @foreach ($books as $book)
                     <div class="col-12of12 large-col-6of12 margin-vert-20px large-margin-vert-40px margin-top-0px">
-                        <x-card>
+                        <x-card element='anchor' href="{{ $book['href'] }}" target="_blank">
                             <div class="display-flex">
-                                <div class="margin-right-20px large-margin-right-40px"><a href="{{ $book['href'] }}"
+                                <div class="margin-right-20px large-margin-right-40px"><span
                                         class="digitalbook-thumbnail"><img
-                                            src="/static_assets/images/digitalbook/guideline/{{ $book['thumbnail'] }}"
-                                            alt="" srcset="" class="img-responsive"></a></div>
+                                            src="/static_assets/images/digitalbook/faq/{{ $book['thumbnail'] }}"
+                                            alt="" srcset="" class="img-responsive"></span></div>
                                 <div class="display-flex justify-content-space-between flex-direction-column flex-grow">
                                     <div class="display-flex align-items-center flex-grow">
                                         <p class="large-text-3xlarge text-weight-500">{!! $book['title'] !!}</p>

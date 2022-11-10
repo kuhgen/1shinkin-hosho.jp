@@ -80,7 +80,7 @@
                                     class="radio"></span>元金均等返済</label> </div>
                     </div>
                 </div>
-                <div class="margin-vert-20px large-margin-vert-40px text-center">
+                <div class="margin-vert-30px large-margin-vert-40px text-center">
                     <x-button element='button' type="button" text="計算" v-on:click="calculate" button-type="primary" ></x-button>
                 </div>
             </x-card>
@@ -90,7 +90,7 @@
                 </div>
             </div>
             <x-card style="background-color: #FFFBE6;" id="simulationResult">
-                <x-header-b text="シュミレーション結果"></x-header-b>
+                <x-header-b text="シミレーション結果"></x-header-b>
 
                 <div class="margin-vert-20px large-margin-vert-40px">
 
@@ -119,7 +119,7 @@
                     </div>
                     <p class="text-center text-2xsmall large-text-small">※適用プランの判定方法は保証業務取扱要領（住宅ローン編）をご確認ください。</p>
                 </div>
-                <div class="margin-vert-20px large-margin-vert-40px text-center">
+                <div class="margin-vert-30px large-margin-vert-40px text-center">
                     <x-button element='button' text="リセット" button-type="tertiary" v-on:click="reset" ></x-button>
                 </div>
             </x-card>

@@ -111,7 +111,11 @@ input[type="radio"]:checked + label .radio{
     //border: solid 2px #F3830A;
 }
 input[type="radio"]:checked + label .radio::after{
-    width: 12px;
-    height: 12px;
+    width: 8px;
+    height: 8px;
     background-color: #F3830A;
+    @include media-breakpoint-up(large) {
+        width: 12px;
+        height: 12px;
+    }
 }

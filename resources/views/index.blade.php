@@ -8,9 +8,7 @@
         <div class="bd-header-content">
             <div class="margin-vert-30px large-margin-vert-90px">
                 <div class="bd-headline">
-                    @if (Auth::guard('users')->check())
-                        <h1 class="bd-title">{{ Auth::guard('users')->user()->bank_name }}信用金庫専用<br>WEBページ</h1>
-                    @endif
+                    <h1 class="bd-title">信用金庫専用<br>WEBページ</h1>
                     <div class="bd-title-bar"><span class="bd-title-bar-line"></span><span
                             class="bd-title-bar-line"></span><span class="bd-title-bar-line"></span></div>
                 </div>

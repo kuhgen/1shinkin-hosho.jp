@@ -44,7 +44,7 @@ class Calculator{
     async request(){
 
         async function processAsync(resource) {
-            const request = new Request(`/static_assets/csv/simulator/${resource.file}`);
+            const request = new Request(`/static_assets/json/simulator/${resource.file}`);
             const response = await fetch(request);
             const json = await response.json();
             return {

@@ -7,15 +7,17 @@ use Illuminate\View\Component;
 class Card extends Component
 {
     public $type;
+    public $element;
 
     /**
      * Create a new component instance.
      *
      * @return void
      */
-    public function __construct($type = 'primary')
+    public function __construct($type = 'primary', $element = 'div')
     {
         $this->type = $type;
+        $this->element = $element;
         
     }
 

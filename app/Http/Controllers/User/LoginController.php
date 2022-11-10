@@ -30,7 +30,7 @@ class LoginController extends Controller
         return back()
         ->withInput()
                 ->withErrors([
-                    'login' => 'ログインに失敗しました'
+                    'login' => 'ユーザーIDまたはパスワードが正しくありません'
                 ]);
         }
 
