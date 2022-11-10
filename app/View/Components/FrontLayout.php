@@ -6,7 +6,7 @@ use Illuminate\View\Component;
 use Illuminate\Support\Facades\Auth;
 class FrontLayout extends Component
 {
-    public $user_id;
+    public $bank_code;
     /**
      * Create a new component instance.
      *
@@ -15,11 +15,11 @@ class FrontLayout extends Component
     public function __construct()
     {
         if( Auth::guard('users')->check() ){
-            $userId = Auth::guard('users')->user()->user_id;
+            $bank_code = Auth::guard('users')->user()->bank_code;
         }else{
-            $userId = null;
+            $bank_code = null;
         }
-        $this->user_id = $userId;
+        $this->bank_code = $bank_code;
     }
 
     /**

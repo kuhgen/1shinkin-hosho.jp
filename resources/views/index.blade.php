@@ -45,7 +45,7 @@
                                 </div>
                                 <div class="flex-auto margin-left-auto">
                                     <div class="text-center">
-                                        <x-button href="{{ route('digitalbook.guideline', ['user_id' => $user_id]) }}" text="詳細はこちら">
+                                        <x-button href="{{ route('digitalbook.guideline', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら">
                                             <x-slot:after><svg class="component-button-icon-svg"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
                                                     <path
@@ -78,7 +78,7 @@
                                 </div>
                                 <div class="flex-auto margin-left-auto">
                                     <div class="text-center">
-                                        <x-button type href="{{ route('digitalbook.faq', ['user_id' => $user_id]) }}" text="詳細はこちら">
+                                        <x-button type href="{{ route('digitalbook.faq', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら">
                                             <x-slot:after><svg class="component-button-icon-svg"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
                                                     <path
@@ -115,7 +115,7 @@
                                 </div>
                                 <div class="flex-auto margin-left-auto">
                                     <div class="text-center">
-                                        <x-button button-type="secondary" href="{{ route('simulation.index', ['user_id' => $user_id] ) }}"
+                                        <x-button button-type="secondary" href="{{ route('simulation.index', [ 'bankCode' => $bank_code ] ) }}"
                                             text="詳細はこちら">
                                             <x-slot:after><svg class="component-button-icon-svg"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">

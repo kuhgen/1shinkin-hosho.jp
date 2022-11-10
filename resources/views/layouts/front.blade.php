@@ -23,7 +23,7 @@
             <header class="SITE-header">
                 <div class="SITE-header-container">
                     <div class="SITE-header-identity">
-                        <a href="{{ $user_id ? route('index', ['user_id' => $user_id]) : '' }}"><img src="/static_assets/images/identity.png" alt="" class="img-responsive"></a>
+                        <a href="{{ $bank_code ? route('index', ['bankCode' => $bank_code]) : '' }}"><img src="/static_assets/images/identity.png" alt="" class="img-responsive"></a>
                     </div>
                 </div>
             </header>

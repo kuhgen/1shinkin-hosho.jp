@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin;
 use App\Http\Controllers\User;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Http\Request;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -49,16 +50,23 @@ Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 // Route::get('/', [User\IndexController::class, 'index'])
 //     ->middleware('auth.user:users')->name('index');
 
-Route::middleware('auth.user:users')->group( function() {
+Route::middleware('auth.user:users')->group( function($t) {
+
+    Route::middleware('auth.user.path')->get('/', function( Request $request ){ 
+        return view('index', [ 'bank_code'=> $request->input('bankCode') ] ); 
+    })->name('index');
     
-    Route::group(['prefix' => '{user_id}'], function(){
-        
-        Route::middleware('auth.user.path')->get('/', [User\IndexController::class, 'index'])->name('index');
-        Route::middleware('auth.user.path')->get('/simulation', function($user_id){ return view('simulation.index', ['user_id' => $user_id]); })->name('simulation.index');
-        Route::middleware('auth.user.path')->get('/digitalbook/faq', function($user_id){ return view('digitalbook.faq', ['user_id' => $user_id]); })->name('digitalbook.faq');
-        Route::middleware('auth.user.path')->get('/digitalbook/guideline', function($user_id){ return view('digitalbook.guideline', ['user_id' => $user_id]); })->name('digitalbook.guideline');
-
-
-    });
+    Route::middleware('auth.user.path')->get('/digitalbook/guideline', function( Request $request ){ 
+        return view('digitalbook.guideline', [ 'bank_code'=> $request->input('bankCode') ]); 
+    })->name('digitalbook.guideline');
+    
+    Route::middleware('auth.user.path')->get('/simulation', function( Request $request ){ 
+        return view('simulation.index', ['user_id' => $request->input('bankCode') ]); 
+    })->name('simulation.index');
+    
+    Route::middleware('auth.user.path')->get('/digitalbook/faq', function( Request $request ){ 
+        return view('digitalbook.faq', ['user_id' => $request->input('bankCode') ]); 
+    })->name('digitalbook.faq');
+    
 
 });

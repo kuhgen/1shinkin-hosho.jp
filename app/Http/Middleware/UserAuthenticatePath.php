@@ -17,11 +17,12 @@ class UserAuthenticatePath
      */
     public function handle(Request $request, Closure $next)
     {
-        $authenticated_user_id = Auth::guard('users')->user()->user_id;
-        $user_id = $request->route('user_id');
+        $authenticated_user_bank_code = Auth::guard('users')->user()->bank_code;
+        $bank_code = $request->input('bankCode');
 
-        if( $authenticated_user_id !== $user_id){
-            return redirect()->route('index', [ 'user_id' => $authenticated_user_id ] );
+        if( $authenticated_user_bank_code !== $bank_code){
+            //dd($authenticated_user_bank_code);
+            return redirect()->route('index', [ 'bankCode' => $authenticated_user_bank_code ]);
         }
         return $next($request);
     }
