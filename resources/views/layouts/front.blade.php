@@ -5,7 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title></title>
+    @if (Auth::guard('users')->check())
+    <title>{{ Auth::guard('users')->user()->bank_name }}信用金庫</title>
+    @endif
+    <meta name="robots" content="noindex">
+    <meta name="robots" content="nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
@@ -19,7 +23,7 @@
             <header class="SITE-header">
                 <div class="SITE-header-container">
                     <div class="SITE-header-identity">
-                        <a href="/"><img src="/static_assets/images/identity.png" alt="" class="img-responsive"></a>
+                        <a href="{{ $user_id ? route('index', ['user_id' => $user_id]) : '' }}"><img src="/static_assets/images/identity.png" alt="" class="img-responsive"></a>
                     </div>
                 </div>
             </header>

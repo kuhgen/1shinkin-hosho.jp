@@ -19,7 +19,7 @@ class LoginController extends Controller
         $credentials = $request->only(['user_id', 'password']);
         
         if(Auth::guard('users')->attempt($credentials)){
-            return redirect()->route('index')->with([
+            return redirect()->route('index', ['user_id' => $credentials['user_id']] )->with([
                 'message' => 'ログインしました'
             ]);
         }

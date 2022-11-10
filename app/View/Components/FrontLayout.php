@@ -3,9 +3,10 @@
 namespace App\View\Components;
 
 use Illuminate\View\Component;
-
+use Illuminate\Support\Facades\Auth;
 class FrontLayout extends Component
 {
+    public $user_id;
     /**
      * Create a new component instance.
      *
@@ -13,7 +14,12 @@ class FrontLayout extends Component
      */
     public function __construct()
     {
-        //
+        if( Auth::guard('users')->check() ){
+            $userId = Auth::guard('users')->user()->user_id;
+        }else{
+            $userId = null;
+        }
+        $this->user_id = $userId;
     }
 
     /**

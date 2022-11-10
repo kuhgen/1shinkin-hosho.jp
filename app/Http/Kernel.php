@@ -66,5 +66,7 @@ class Kernel extends HttpKernel
         
         //ユーザ認証
         'auth.user' => \App\Http\Middleware\UserAuthenticate::class,
+        //
+        'auth.user.path' => \App\Http\Middleware\UserAuthenticatePath::class,
     ];
 }

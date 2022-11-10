@@ -3,7 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin;
 use App\Http\Controllers\User;
-
+use Illuminate\Support\Facades\Auth;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -50,17 +50,15 @@ Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 //     ->middleware('auth.user:users')->name('index');
 
 Route::middleware('auth.user:users')->group( function() {
-
-    Route::get('/', [User\IndexController::class, 'index'])->name('index');
     
-    Route::get('/simulation', function(){
-        return view('simulation.index');
-    })->name('simulation.index');
-    Route::get('/digitalbook/faq', function(){
-        return view('digitalbook.faq');
-    })->name('digitalbook.faq');
-    Route::get('/digitalbook/guideline', function(){
-        return view('digitalbook.guideline');
-    })->name('digitalbook.guideline');
+    Route::group(['prefix' => '{user_id}'], function(){
+        
+        Route::middleware('auth.user.path')->get('/', [User\IndexController::class, 'index'])->name('index');
+        Route::middleware('auth.user.path')->get('/simulation', function($user_id){ return view('simulation.index', ['user_id' => $user_id]); })->name('simulation.index');
+        Route::middleware('auth.user.path')->get('/digitalbook/faq', function($user_id){ return view('digitalbook.faq', ['user_id' => $user_id]); })->name('digitalbook.faq');
+        Route::middleware('auth.user.path')->get('/digitalbook/guideline', function($user_id){ return view('digitalbook.guideline', ['user_id' => $user_id]); })->name('digitalbook.guideline');
+
+
+    });
 
 });
