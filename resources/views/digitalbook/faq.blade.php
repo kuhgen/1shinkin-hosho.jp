@@ -1,4 +1,4 @@
-<x-front-layout>
+<x-app-layout>
 
     <div class="container">
         <div class="margin-vert-25px large-margin-vert-50px">
@@ -101,4 +101,4 @@
         </div>
     </div>
 
-</x-front-layout>
+</x-app-layout>

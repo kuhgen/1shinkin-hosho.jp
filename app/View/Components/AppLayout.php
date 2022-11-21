@@ -3,9 +3,11 @@
 namespace App\View\Components;
 
 use Illuminate\View\Component;
+use Illuminate\Support\Facades\Auth;
 
 class AppLayout extends Component
 {
+    public $bank_code;
     /**
      * Create a new component instance.
      *
@@ -13,7 +15,12 @@ class AppLayout extends Component
      */
     public function __construct()
     {
-        //
+        if( Auth::guard('users')->check() ){
+            $bank_code = Auth::guard('users')->user()->bank_code;
+        }else{
+            $bank_code = null;
+        }
+        $this->bank_code = $bank_code;
     }
 
     /**

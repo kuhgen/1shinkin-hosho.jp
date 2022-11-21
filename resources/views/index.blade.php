@@ -1,4 +1,4 @@
-<x-front-layout>
+<x-app-layout>
 
     {{-- @if (session('message'))
         <p>{{ session('message') }}</p>
@@ -132,4 +132,4 @@
         </div>
     </div>
 
-</x-front-layout>
+</x-app-layout>

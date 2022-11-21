@@ -5,6 +5,12 @@
 .bd-navbar {
     background-color: var(--bs-primary);
 }
+.navbar-brand{
+    width: 130px;
+}
+.navbar-brand-img{
+    max-width: 100%;
+}
 
 .bd-navbar .navbar-nav .nav-link {
     padding-right: .25rem;

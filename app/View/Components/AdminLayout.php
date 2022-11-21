@@ -3,10 +3,9 @@
 namespace App\View\Components;
 
 use Illuminate\View\Component;
-use Illuminate\Support\Facades\Auth;
-class FrontLayout extends Component
+
+class AdminLayout extends Component
 {
-    public $bank_code;
     /**
      * Create a new component instance.
      *
@@ -14,12 +13,7 @@ class FrontLayout extends Component
      */
     public function __construct()
     {
-        if( Auth::guard('users')->check() ){
-            $bank_code = Auth::guard('users')->user()->bank_code;
-        }else{
-            $bank_code = null;
-        }
-        $this->bank_code = $bank_code;
+        //
     }
 
     /**
@@ -29,6 +23,6 @@ class FrontLayout extends Component
      */
     public function render()
     {
-        return view('layouts.front');
+        return view('layouts.admin');
     }
 }

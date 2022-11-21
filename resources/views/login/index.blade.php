@@ -1,4 +1,4 @@
-<x-front-layout>
+<x-app-layout>
     @if (session('message'))
         <p>{{ session('message') }}</p>
     @endif
@@ -25,7 +25,7 @@
                             <label
                                 class="large-text-xlarge text-weight-500 margin-vert-10px large-margin-vert-10px display-block">ユーザーID</label>
                             <input type="text" class="large-text-3xlarge text-weight-500 width-full"
-                                placeholder="shinkin1234" name="user_id" value="{{ old('user_id') }}">
+                                placeholder="ユーザーID" name="user_id" value="{{ old('user_id') }}">
                                 @error('user_id')
                                     <p>{{ $message }}</p>
                                 @enderror
@@ -35,7 +35,7 @@
                             <label
                                 class="large-text-xlarge text-weight-500 margin-vert-10px large-margin-vert-10px display-block">パスワード</label>
                             <input class="large-text-3xlarge text-weight-500 width-full"
-                                placeholder="kikin123" type="password" name="password" value="{{ old('password') }}">
+                                placeholder="パスワード" type="password" name="password" value="{{ old('password') }}">
                                 @error('password')
                                     <p>{{ $message }}</p>
                                 @enderror
@@ -59,4 +59,4 @@
             </div>
         </div>
     </div>
-</x-front-layout>
+</x-app-layout>

@@ -25,6 +25,18 @@ class UserController extends Controller
             'bank_code' => $bank_code
         ]);
     }
+    /**
+     * 銀行コード一覧表示
+     */
+    public function indexBankCode(Request $request)
+    {
+        
+        $users = User::orderBy('bank_code', 'asc');
+
+        return view('admin.bank_code.index', [
+            'users' => $users->paginate(20),
+        ]);
+    }
     
     public function create()
     {

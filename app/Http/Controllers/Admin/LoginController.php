@@ -24,7 +24,7 @@ class LoginController extends Controller
         //認証に成功した場合
         if( Auth::guard('administrators')->attempt($credentials) ){
             return redirect()->route('admin')->with([
-                'message' => 'ログインしました',
+                //'message' => 'ログインしました',
             ]);
         }
 

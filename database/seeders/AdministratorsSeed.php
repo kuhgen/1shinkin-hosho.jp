@@ -19,8 +19,8 @@ class AdministratorsSeed extends Seeder
 
         $administrator = new \App\Models\Administrator();
         $administrator->name = '管理者';
-        $administrator->user_id = 'admin';
-        $administrator->password = Hash::make('password');
+        $administrator->user_id = '1shinkin';
+        $administrator->password = Hash::make('hosho');
         $administrator->save();
     }
 }

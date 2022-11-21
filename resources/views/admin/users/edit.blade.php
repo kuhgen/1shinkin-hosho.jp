@@ -1,4 +1,4 @@
-<x-app-layout>
+<x-admin-layout>
 
     @if ($errors->any())
         <div class="alert alert-danger" role="alert">
@@ -42,4 +42,4 @@
     </div>
 
 
-</x-app-layout>
+</x-admin-layout>

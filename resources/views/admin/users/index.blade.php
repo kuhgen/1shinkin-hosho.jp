@@ -1,4 +1,4 @@
-<x-app-layout>
+<x-admin-layout>
     
    
         <div class="d-flex align-items-md-center justify-content-end my-5">
@@ -72,4 +72,4 @@
         {{ $users->links() }}
     </div>
 
-</x-app-layout>
+</x-admin-layout>

@@ -30,13 +30,15 @@ Route::prefix('admin')->group(function(){
 
 Route::prefix('admin')->middleware('auth:administrators')->group(function(){
 
-    Route::get('/', [Admin\IndexController::class, 'index'])->name('admin');
+    Route::get('/', [Admin\UserController::class, 'index'])->name('admin');
     Route::get('/users', [Admin\UserController::class, 'index'])->name('admin.users.index');
     Route::get('/users/create', [Admin\UserController::class, 'create'])->name('admin.users.create');
     Route::post('/users/store', [Admin\UserController::class, 'store'])->name('admin.users.store');
     Route::get('/users/{user}/edit', [Admin\UserController::class, 'edit'])->name('admin.users.edit');
     Route::patch('/users/{user}/update', [Admin\UserController::class, 'update'])->name('admin.users.update');
     Route::delete('users/{user}/delete', [Admin\UserController::class, 'destroy'])->name('admin.users.destroy');
+
+    Route::get('/bank_code', [Admin\UserController::class, 'indexBankCode'])->name('admin.bank_code.index');
 
     Route::get('/logout', [Admin\LoginController::class, 'logout']);
 
