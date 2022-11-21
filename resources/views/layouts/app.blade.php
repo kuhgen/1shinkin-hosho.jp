@@ -8,8 +8,7 @@
     @if (Auth::guard('users')->check())
     <title>{{ Auth::guard('users')->user()->bank_name }}信用金庫</title>
     @endif
-    <meta name="robots" content="noindex">
-    <meta name="robots" content="nofollow">
+    <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
