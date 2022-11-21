@@ -68,5 +68,7 @@ class Kernel extends HttpKernel
         'auth.user' => \App\Http\Middleware\UserAuthenticate::class,
         //
         'auth.user.path' => \App\Http\Middleware\UserAuthenticatePath::class,
+        //IP制限
+        'firewall' => \App\Http\Middleware\Firewall::class
     ];
 }

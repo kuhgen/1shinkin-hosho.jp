@@ -1,0 +1,41 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Symfony\Component\HttpFoundation\IpUtils;
+
+class Firewall
+{
+    private const IP = [
+        '127.0.0.1',//ローカル
+        '116.64.21.86',//所沢
+        '120.74.16.130',//東久留米
+        '118.238.221.154',//恵比寿
+        '52.155.115.9',//基金
+        '52.156.40.116',//基金
+    ];
+    /**
+     * Handle an incoming request.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @param  \Closure(\Illuminate\Http\Request): (\Illuminate\Http\Response|\Illuminate\Http\RedirectResponse)  $next
+     * @return \Illuminate\Http\Response|\Illuminate\Http\RedirectResponse
+     */
+    public function handle(Request $request, Closure $next){
+        if( !$this->isAllowedIp($request->ip()) ){
+            abort(403);
+            //abort(403, sprintf('Acccess denied from %s', $request->ip()) );
+        }
+        return $next($request);
+    }
+
+    /**
+     * @param string $ip
+     * @return bool
+     */
+    private function isAllowedIp(string $ip): bool{
+        return IpUtils::checkIp($ip, self::IP );
+    }
+}

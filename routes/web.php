@@ -21,14 +21,14 @@ use Illuminate\Http\Request;
 // });
 
 //管理者
-Route::prefix('admin')->group(function(){
+Route::prefix('admin')->middleware('firewall')->group(function(){
     
     Route::get('/login', [Admin\LoginController::class, 'index']);
     Route::post('/login', [Admin\LoginController::class, 'login'])->name('admin.login');
 
 });
 
-Route::prefix('admin')->middleware('auth:administrators')->group(function(){
+Route::prefix('admin')->middleware(['firewall', 'auth:administrators'])->group(function(){
 
     Route::get('/', [Admin\UserController::class, 'index'])->name('admin');
     Route::get('/users', [Admin\UserController::class, 'index'])->name('admin.users.index');
