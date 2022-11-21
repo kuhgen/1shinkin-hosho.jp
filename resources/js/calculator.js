@@ -16,7 +16,6 @@ class DataTable{
         this.data = data;
     }
     getFee(year, month){
-        console.log(year, month);
         const table = this.data.table;
         const plan = this.data.plan;
         const method = this.data.method;
@@ -28,10 +27,10 @@ class DataTable{
             if( typeof fee === 'undefined' ){
                 throw '【' + plan + '】' + '＜' + method + '＞' + year + '年数（年）' + month + '月数（ヶ月）合致するデータが見つかりません';
             }
+            return fee;
         }catch(e){
             console.log(e);
         }
-        return fee;
     }
 }
 
@@ -79,7 +78,7 @@ class Calculator{
            let fee = dataTable.getFee(guaranteeYear, guaranteeMonth);
            result.push({
             plan: plans[i],
-            fee: fee*guaranteedAmount
+            fee: new Intl.NumberFormat('ja', { minimumIntegerDigits: 3 }).format( fee*guaranteedAmount )
            });
         }
         return result;
