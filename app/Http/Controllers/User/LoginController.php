@@ -7,17 +7,24 @@ use Illuminate\Contracts\Auth\Guard;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use App\Models\User;
+use Illuminate\Support\Facades\Session;
 
 class LoginController extends Controller
 {
     public function index()
     {
         //dd();
+        //var_dump(Auth::guard('users')->check());
+        if(Auth::guard('users')->check() ){
+            $user = Auth::guard('users')->user();
+            return redirect()->route('index', ['bankCode' => $user->bank_code ] );
+        }
+
         return view('login.index');
     }
     
     public function login(Request $request)
-    {
+    {   
         $credentials = $request->only(['user_id', 'password']);
 
         if(Auth::guard('users')->attempt($credentials)){
@@ -36,13 +43,17 @@ class LoginController extends Controller
 
     public function logout(Request $request)
     {
+
         Auth::logout();
 
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 
-        return redirect()->route('login')->with([
-            'message' => 'ログアウトしました'
-        ]);
+        Session::flash('message', 'ログアウトしました');
+        return view('login.logout');
+        
+        // return redirect()->route('login')->with([
+        //     'message' => 'ログアウトしました'
+        // ]);
     }
 }

@@ -1,9 +1,10 @@
 <x-app-layout>
-    @if (session('message'))
-        <p>{{ session('message') }}</p>
-    @endif
     <div class="container">
         <div class="margin-vert-60px margin-top-0px">
+
+            {{-- @if (session('message'))
+                <p class="large-text-large text-center text-weight-500">{{ session('message') }}</p>
+            @endif --}}
             <p class="large-text-large text-center text-weight-500">しんきん保証基金のホームページに<br class="large-display-none">アクセスいただきありがとうございます。<br>
                 ユーザーID・パスワードを入力し、<br class="large-display-none">ログインしてください。</p>
             <p class="display-block text-xsmall large-text-small line-height-xtight text-center text-weight-500">

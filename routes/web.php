@@ -47,12 +47,11 @@ Route::prefix('admin')->middleware(['firewall', 'auth:administrators'])->group(f
 // ユーザー
 Route::get('login', [User\LoginController::class, 'index']);
 Route::post('login', [User\LoginController::class, 'login'])->name('login');
-Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 
 // Route::get('/', [User\IndexController::class, 'index'])
 //     ->middleware('auth.user:users')->name('index');
 
-Route::middleware('auth.user:users')->group( function($t) {
+Route::middleware('auth.user:users')->group( function() {
 
     Route::middleware('auth.user.path')->get('/', function( Request $request ){ 
         return view('index', [ 'bank_code'=> $request->input('bankCode') ] ); 
@@ -71,4 +70,5 @@ Route::middleware('auth.user:users')->group( function($t) {
     })->name('digitalbook.faq');
     
 
+    Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 });
