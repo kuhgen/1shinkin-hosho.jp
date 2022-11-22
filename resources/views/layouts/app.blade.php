@@ -5,15 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    @if (Auth::guard('users')->check())
-        <title>{{ isset($title) ? $title . ' | ': ''; }} {{ Auth::guard('users')->user()->bank_name }}</title>
-    @endif
+    <title>{{ isset($title) ? $title . ' | ': ''; }}信用金庫専用WEBページ</title>
     <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
         rel="stylesheet">
     @vite(['resources/css/app.scss', 'resources/css/utility.scss', 'resources/js/app.js'])
+
+    @if (Auth::guard('users')->check())
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        dataLayer.push({ 'user_id': '{{ Auth::guard('users')->user()->user_id }}'});
+    </script>
+    @endif
     <!-- Google Tag Manager -->
     <script>
         (function(w, d, s, l, i) {

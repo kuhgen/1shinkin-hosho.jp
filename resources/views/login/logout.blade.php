@@ -1,4 +1,7 @@
 <x-app-layout>
+    
+    <x-slot name="title">ログアウト</x-slot>
+
     <div class="container">
         <div class="margin-vert-60px margin-top-0px">
 
