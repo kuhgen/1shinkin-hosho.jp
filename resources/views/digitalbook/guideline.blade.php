@@ -1,5 +1,7 @@
 <x-app-layout>
-
+    
+    <x-slot name="title">保証業務取扱要領</x-slot>
+    
     <div class="container">
 
         <div class="margin-vert-25px large-margin-vert-50px">

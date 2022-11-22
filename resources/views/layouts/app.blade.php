@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     @if (Auth::guard('users')->check())
-    <title>{{ Auth::guard('users')->user()->bank_name }}信用金庫</title>
+        <title>{{ isset($title) ? $title . ' | ': ''; }} {{ Auth::guard('users')->user()->bank_name }}</title>
     @endif
     <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">

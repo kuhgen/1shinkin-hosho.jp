@@ -1,5 +1,7 @@
 <x-app-layout>
 
+    <x-slot name="title">個人向けローン保証制度Q&A集等</x-slot>
+
     <div class="container">
         <div class="margin-vert-25px large-margin-vert-50px">
             <x-header-a text="個人向けローン保証制度Q&A集等"></x-header-a>

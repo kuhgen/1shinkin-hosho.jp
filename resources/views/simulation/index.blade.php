@@ -1,4 +1,7 @@
 <x-app-layout>
+    
+    <x-slot name="title">住宅ローン保証料シミュレーション</x-slot>
+
     <div class="container">
         <div class="margin-vert-25px large-margin-vert-55px">
             <x-header-a text="住宅ローン保証料シミュレーション（一括払型）"></x-header-a>
