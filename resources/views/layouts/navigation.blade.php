@@ -1,7 +1,7 @@
 <header class="navbar navbar-expand-md navbar-dark bd-navbar">
   <nav class="container-xxl flex-wrap flex-md-nowrap" aria-label="Main navigation">
     <a class="navbar-brand p-0 me-2" href="{{ route('admin') }}" aria-label="">
-      <img src="/assets/images/identity.png" alt="" srcset="" class="navbar-brand-img">  
+      <img src="/admin/images/identity.png" alt="" srcset="" class="navbar-brand-img">  
     </a>
 
     <div class="collapse navbar-collapse" id="bdNavbar">
