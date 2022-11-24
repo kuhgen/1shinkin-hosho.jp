@@ -56,7 +56,7 @@ class UserController extends Controller
         $user->bank_name = $bank_name;
         $user->bank_code = $bank_code;
         $user->user_id = $user_id;
-        $user->password = Hash::make($password);
+        $user->password = $password;
 
         $user->save();
 
@@ -79,13 +79,12 @@ class UserController extends Controller
 
     public function update(UpdateUserRequest $request, User $user)
     {   
-
         $bank_name = $request->input('bank_name');
         // Laravel は空文字列の場合はnullを代入する
         $password = $request->input('password');
 
         $user->bank_name = $bank_name;
-        $user->password = !is_null($password) ? Hash::make($password) : $user->password;
+        $user->password = $password;
 
         $user->save();
         return redirect()->route('admin.users.index')->with([

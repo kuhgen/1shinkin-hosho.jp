@@ -51,7 +51,7 @@
                         <td class="text-center align-middle">{{ $user->bank_name}}</td>
                         <td class="text-center align-middle">{{ $user->bank_code}}</td>
                         <td class="text-center align-middle">{{ $user->user_id }}</td>
-                        <td class="text-center align-middle">********</td>
+                        <td class="text-center align-middle">{{ $user->password }}</td>
                         <td class="text-center">
                             @if( !$deleted )
                                 <div class="d-flex justify-content-end">

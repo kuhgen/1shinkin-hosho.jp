@@ -64,12 +64,12 @@
       @enderror
 
       <div class="form-floating">
-        <input type="text" name="user_id" class="form-control" id="floatingInput" placeholder="shinkin1234" value="{{ old('userid') }}">
+        <input type="text" name="user_id" class="form-control" id="floatingInput" placeholder="shinkin1234" value="{{ old('user_id') }}">
         <label for="floatingInput">ユーザーID</label>
       </div>
       
       <div class="form-floating">
-        <input type="password" name="password" class="form-control" id="floatingPassword" placeholder="Password" value="{{ old('password') }}">
+        <input type="password" name="password" class="form-control" id="floatingPassword" placeholder="Password" value="">
         <label for="floatingPassword">パスワード</label>
       </div>
 

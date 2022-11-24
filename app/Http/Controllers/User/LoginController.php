@@ -26,13 +26,20 @@ class LoginController extends Controller
     public function login(Request $request)
     {   
         $credentials = $request->only(['user_id', 'password']);
-
-        if(Auth::guard('users')->attempt($credentials)){
-            $user = User::where('user_id', $credentials['user_id'])->firstOrFail();
+        
+        $user = User::where('user_id', $credentials['user_id'])->firstOrFail();
+        if($user->password === $credentials['password']) {
+            Auth::guard('users')->login($user);
             return redirect()->route('index', ['bankCode' => $user->bank_code ] )->with([
                 'message' => 'ログインしました'
             ]);
         }
+        // if(Auth::guard('users')->attempt($credentials)){
+        //     $user = User::where('user_id', $credentials['user_id'])->firstOrFail();
+        //     return redirect()->route('index', ['bankCode' => $user->bank_code ] )->with([
+        //         'message' => 'ログインしました'
+        //     ]);
+        // }
         
         return back()
         ->withInput()

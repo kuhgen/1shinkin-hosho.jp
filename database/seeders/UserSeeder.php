@@ -43,7 +43,7 @@ class UserSeeder extends Seeder
                 'user_id' => $user_id,
                 'bank_code' => $bank_code,
                 'bank_name' => $bank_name,
-                'password' => Hash::make($password),
+                'password' => $password,//ハッシュ化する場合はHash::make($password),
             ]);
             $count++;
         }

@@ -31,9 +31,9 @@
                         value="{{ @$user->user_id }}" />
                 </div>
                 <div class="col-12">
-                    <label class="form-label" for="password">新しいパスワード</label>
+                    <label class="form-label" for="password">パスワード</label>
                     <input class="form-control" id="password" name="password"
-                        value="{{ old('password') }}" />
+                        value="{{ old('password', @$user->password) }}" />
                 </div>
             </div>
             <hr class="my-4">

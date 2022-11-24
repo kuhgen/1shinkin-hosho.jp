@@ -32,7 +32,7 @@ class Handler extends ExceptionHandler
      */
     protected $dontFlash = [
         'current_password',
-        'password',
+        //'password',通常old('password')はnullになるが推奨されないが表示するようにする
         'password_confirmation',
     ];
 

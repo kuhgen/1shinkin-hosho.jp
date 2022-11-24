@@ -25,7 +25,7 @@ class UpdateUserRequest extends FormRequest
     {
         return [
             'bank_name' => ['required', 'max:30'],
-            'password' => ['nullable', 'regex:/^[!-~]+$/','min:4', 'max:8']//半角英数字記号
+            'password' => ['regex:/^[!-~]+$/','min:4', 'max:8']//半角英数字記号
         ];
     }
 }
