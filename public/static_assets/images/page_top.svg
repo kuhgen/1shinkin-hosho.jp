@@ -1,14 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="69.979" height="69.595" viewBox="0 0 69.979 69.595">
-  <g id="グループ_941" data-name="グループ 941" transform="translate(-1317.021 -1612)">
-    <text id="TOP" transform="translate(1336 1659.297)" fill="#333" font-size="16" font-family="NotoSansJP-Bold, Noto Sans JP" font-weight="700"><tspan x="0" y="0">TOP</tspan></text>
-    <path id="パス_98" data-name="パス 98" d="M26,20.006l7.541,6.46L26,32.933" transform="translate(1325.494 1664.297) rotate(-90)" fill="none" stroke="#333" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-    <g id="グループ_102" data-name="グループ 102" transform="translate(718.929 932.48)">
-      <path id="パス_123" data-name="パス 123" d="M1086.16,697.008l2.187-1.263a34.8,34.8,0,0,0-28.111-16.225v2.524A32.281,32.281,0,0,1,1086.16,697.008Z" transform="translate(-425.639)" fill="#ffdb0c"/>
-      <path id="パス_124" data-name="パス 124" d="M1060.236,1354.144v2.524a34.8,34.8,0,0,0,28.111-16.225l-2.187-1.263A32.281,32.281,0,0,1,1060.236,1354.144Z" transform="translate(-425.639 -607.553)" fill="#8ad1f5"/>
-      <path id="パス_125" data-name="パス 125" d="M1405.579,945.765l2.186,1.262a34.864,34.864,0,0,0,0-32.462l-2.186,1.262a32.356,32.356,0,0,1,0,29.938Z" transform="translate(-743.703 -216.479)" fill="#f3830a"/>
-      <path id="パス_126" data-name="パス 126" d="M694.09,682.059V679.52a34.8,34.8,0,0,0-28.111,16.225l2.426,1.4A32.285,32.285,0,0,1,694.09,682.059Z" transform="translate(-62.525)" fill="#4aa335"/>
-      <path id="パス_127" data-name="パス 127" d="M668.405,1337.429l-2.426,1.4a34.8,34.8,0,0,0,28.111,16.225v-2.538A32.285,32.285,0,0,1,668.405,1337.429Z" transform="translate(-62.525 -605.94)" fill="#0090d8"/>
-      <path id="パス_128" data-name="パス 128" d="M604.538,915.972l-2.438-1.407a34.864,34.864,0,0,0,0,32.462l2.438-1.408a32.357,32.357,0,0,1,0-29.647Z" transform="translate(0 -216.479)" fill="#ced85d"/>
-    </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 69.98 69.6">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #8ad1f5;
+      }
+
+      .cls-2 {
+        fill: #ffdb0c;
+      }
+
+      .cls-3 {
+        fill: #0090d8;
+      }
+
+      .cls-4 {
+        fill: #f3830a;
+      }
+
+      .cls-5 {
+        fill: #4aa335;
+      }
+
+      .cls-6 {
+        fill: none;
+        stroke: #333;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-7 {
+        fill: #ced85d;
+      }
+    </style>
+  </defs>
+  <path id="_パス_98" data-name="パス 98" class="cls-6" d="M28.5,39.04l6.46-7.54,6.47,7.54"/>
+  <g id="_グループ_102" data-name="グループ 102">
+    <path id="_パス_123" data-name="パス 123" class="cls-2" d="M62.43,17.49l2.19-1.26C58.5,6.51,47.98,.44,36.51,0V2.52c10.57,.44,20.26,6.03,25.92,14.96Z"/>
+    <path id="_パス_124" data-name="パス 124" class="cls-1" d="M36.51,67.07v2.52c11.47-.44,21.99-6.51,28.11-16.22l-2.19-1.26c-5.67,8.93-15.35,14.53-25.92,14.96Z"/>
+    <path id="_パス_125" data-name="パス 125" class="cls-4" d="M63.78,49.77l2.19,1.26c5.34-10.16,5.34-22.3,0-32.46l-2.19,1.26c4.89,9.38,4.89,20.56,0,29.94h0Z"/>
+    <path id="_パス_126" data-name="パス 126" class="cls-5" d="M33.47,2.54V0C22,.44,11.48,6.51,5.36,16.22l2.43,1.4C13.38,8.71,22.96,3.08,33.47,2.54Z"/>
+    <path id="_パス_127" data-name="パス 127" class="cls-3" d="M7.79,51.97l-2.43,1.4c6.12,9.71,16.64,15.79,28.11,16.22v-2.54c-10.51-.54-20.09-6.17-25.68-15.09Z"/>
+    <path id="_パス_128" data-name="パス 128" class="cls-7" d="M6.45,19.97l-2.44-1.41c-5.34,10.16-5.34,22.3,0,32.46l2.44-1.41c-4.79-9.3-4.79-20.35,0-29.65Z"/>
   </g>
 </svg>

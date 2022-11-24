@@ -2,6 +2,10 @@
 
     <div class="table-responsive">
         <table class="table bg-white">
+            <colgroup>
+                <col width="50%">
+                <col width="50%">
+            </colgroup>
             <thead>
                 <tr>
                     <th class="text-center py-3">信用金庫名</th>

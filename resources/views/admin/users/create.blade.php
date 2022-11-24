@@ -30,6 +30,20 @@
             <button class="w-100 btn btn-primary btn-lg" type="submit">登録する</button>
         </form>
     </div>
+    <script>
+        (function(){
+            function convertHankaku(value){
+                let ret;
+                ret = value.replace(/[０-９]/g, (str) => {
+                    return String.fromCharCode(str.charCodeAt(0) - 65248 );
+                });
+                return ret;
+            }
+            document.getElementById('bankCode').addEventListener('blur', (e)=>{
+                e.target.value = convertHankaku(e.target.value);
+            });
+        })();
+    </script>
 
 
 </x-admin-layout>
