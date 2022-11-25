@@ -93,7 +93,7 @@
                 </div>
             </div>
             <x-card style="background-color: #FFFBE6;" id="simulationResult">
-                <x-header-b text="シミレーション結果"></x-header-b>
+                <x-header-b text="シミュレーション結果"></x-header-b>
 
                 <div class="margin-vert-20px large-margin-vert-40px">
 

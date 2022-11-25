@@ -76,7 +76,7 @@
       <button class="w-100 btn btn-lg btn-primary mt-4" type="submit">ログイン</button>
 
 
-      <p class="mt-5 mb-3 text-muted">&copy しんきん保証</p>
+      <p class="mt-5 mb-3 text-muted">&copy 一般社団法人しんきん保証基金</p>
 
     </form>
   </main>

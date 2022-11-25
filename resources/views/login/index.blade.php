@@ -11,7 +11,7 @@
             <p class="large-text-large text-center text-weight-500">しんきん保証基金のホームページに<br class="large-display-none">アクセスいただきありがとうございます。<br>
                 ユーザーID・パスワードを入力し、<br class="large-display-none">ログインしてください。</p>
             <p class="display-block text-xsmall large-text-small line-height-xtight text-center text-weight-500">
-                ※ユーザーID・パスワードをお忘れの方は、自金庫の消費者ローンご担当部門までご確認ください。</p>
+                ※ユーザーID・パスワードをお忘れの方は、自金庫の<br class="large-display-none">消費者ローンご担当部門までご確認ください。</p>
             <div class="margin-vert-30px large-margin-vert-60px">
                 <x-card type="tertiary">
                     <h1 class="text-center text-medium large-text-4xlarge margin-vert-15px large-margin-vert-30px">
