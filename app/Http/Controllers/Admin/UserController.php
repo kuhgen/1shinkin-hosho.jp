@@ -17,9 +17,9 @@ class UserController extends Controller
         $bank_name = $request->bank_name;
         
         $users = $with_trashed ? User::withTrashed()->orderBy('bank_code', 'asc') : User::orderBy('bank_code', 'asc');
-        $users = $bank_name ? $users->where('bank_name', $bank_name ) : $users;
-
-
+        //$users = $bank_name ? $users->where('bank_name', $bank_name ) : $users;
+        $users = $bank_name ? $users->where('bank_name', "LIKE", "%$bank_name%" ) : $users;
+        
         return view('admin.users.index', [
             'users' => $users->paginate(20),
             'bank_name' => $bank_name
