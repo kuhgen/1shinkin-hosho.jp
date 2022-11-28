@@ -14,15 +14,15 @@ class UserController extends Controller
     public function index(Request $request)
     {
         $with_trashed = $request->withTrashed;
-        $bank_code = $request->bank_code;
+        $bank_name = $request->bank_name;
         
         $users = $with_trashed ? User::withTrashed()->orderBy('bank_code', 'asc') : User::orderBy('bank_code', 'asc');
-        $users = $bank_code ? $users->where('bank_code', $bank_code ) : $users;
+        $users = $bank_name ? $users->where('bank_name', $bank_name ) : $users;
 
 
         return view('admin.users.index', [
             'users' => $users->paginate(20),
-            'bank_code' => $bank_code
+            'bank_name' => $bank_name
         ]);
     }
     /**

@@ -6,7 +6,7 @@
                 <div class="col-auto ms-auto">
                     <form class="" action="{{ route('admin.users.index') }}" method="get">
                         <div class="input-group">
-                            <input name="bank_code" value="{{ $bank_code }}" type="text" class="form-control" placeholder="金融コード">
+                            <input name="bank_name" value="{{ $bank_name }}" type="text" class="form-control" placeholder="信用金庫名">
                             <button class="btn btn-primary" type="submit">検索</button>
                             @if(Request::get('withTrashed'))
                             <input type="hidden" name="withTrashed" value="1">
