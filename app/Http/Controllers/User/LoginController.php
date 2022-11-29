@@ -27,8 +27,8 @@ class LoginController extends Controller
     {   
         $credentials = $request->only(['user_id', 'password']);
         
-        $user = User::where('user_id', $credentials['user_id'])->firstOrFail();
-        if($user->password === $credentials['password']) {
+        $user = User::where('user_id', $credentials['user_id'])->first();
+        if($user && $user->password === $credentials['password']) {
             Auth::guard('users')->login($user);
             return redirect()->route('index', ['bankCode' => $user->bank_code ] )->with([
                 'message' => 'ログインしました'
