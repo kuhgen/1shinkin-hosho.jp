@@ -2,6 +2,21 @@ import { createApp } from "vue/dist/vue.esm-bundler";
 import Calculator from "./calculator";
 import Smoothscroll from './smoothscroll';
 
+/**
+ * 半角全角数字以外の入力を除去する
+ */
+function filterDegitString(value){
+    const regx = /[^0-9０-９]/g;
+    if(regx.test(value)){
+        return value.replace(regx, (str) => {
+            return '';
+        })
+    }
+    return value;
+}
+/**
+ * 全角数字を半角に変換する 
+ */
 function convertHankaku(value) {
     const regx = /[０-９]/g;
     if (regx.test(value)) {
@@ -124,7 +139,8 @@ const Simulator = {
         guaranteedAmount: {
             handler(value) {
                 let temp;
-                temp = convertHankaku(value);
+                temp = filterDegitString(value);
+                temp = convertHankaku(temp);
                 this.guaranteedAmount = temp;
                 this.validateAmount();
             },
