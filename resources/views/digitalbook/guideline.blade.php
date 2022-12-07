@@ -82,6 +82,10 @@
             </div>
         </div>
 
+        <div class="margin-vert-60px large-margin-vert-100px margin-top-0px text-center">
+            <x-button href="{{ route('index', [ 'bankCode' => $bank_code ] ) }}" text="TOPへ戻る" button-type="quaternary" style="min-width: 0;"></x-button>
+        </div>
+
     </div>
 
 </x-app-layout>

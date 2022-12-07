@@ -62,11 +62,11 @@ Route::middleware('auth.user:users')->group( function() {
     })->name('digitalbook.guideline');
     
     Route::middleware('auth.user.path')->get('/simulation', function( Request $request ){ 
-        return view('simulation.index', ['user_id' => $request->input('bankCode') ]); 
+        return view('simulation.index', ['bank_code' => $request->input('bankCode') ]); 
     })->name('simulation.index');
     
     Route::middleware('auth.user.path')->get('/digitalbook/faq', function( Request $request ){ 
-        return view('digitalbook.faq', ['user_id' => $request->input('bankCode') ]); 
+        return view('digitalbook.faq', ['bank_code' => $request->input('bankCode') ]); 
     })->name('digitalbook.faq');
     
 
