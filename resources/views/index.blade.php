@@ -44,7 +44,7 @@
                                 </div>
                                 <div class="flex-auto margin-left-auto">
                                     <div class="text-center">
-                                        <x-button href="{{ route('digitalbook.guideline', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら" tabindex="-1">
+                                        <x-button href="{{ route('digitalbook.guideline', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら">
                                             <x-slot:after><svg class="component-button-icon-svg"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
                                                     <path
@@ -55,6 +55,7 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="card-cover"><p class="card-cover-text">ただいま準備中です。</p></div>
                     </x-card>
                 </div>
                 <div class="margin-vert-20px large-margin-vert-40px">
@@ -77,7 +78,7 @@
                                 </div>
                                 <div class="flex-auto margin-left-auto">
                                     <div class="text-center">
-                                        <x-button type href="{{ route('digitalbook.faq', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら" tabindex="-1">
+                                        <x-button type href="{{ route('digitalbook.faq', [ 'bankCode' => $bank_code ] ) }}" text="詳細はこちら">
                                             <x-slot:after><svg class="component-button-icon-svg"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
                                                     <path
@@ -88,6 +89,7 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="card-cover"><p class="card-cover-text">ただいま準備中です。</p></div>
                     </x-card>
                 </div>
             </div>
