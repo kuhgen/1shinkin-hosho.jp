@@ -15,25 +15,25 @@
                         [
                             'title' => '消費者ローン・<br>フリーローン',
                             'thumbnail' => '1.png',
-                            'href' => 'https://1shinkin-hosho.jp/',
+                            'href' => '',
                             'edition' => '2023年4月　一部改正',
                         ],
                         [
                             'title' => '住宅ローン',
                             'thumbnail' => '2.png',
-                            'href' => 'https://1shinkin-hosho.jp/',
+                            'href' => '/digitalbooks/book_shinkinhosho2302e_all/book/',
                             'edition' => '2023年1月　一部改正',
                         ],
                         [
                             'title' => '保証料の返戻、<br>保証料・保証残高の登録',
                             'thumbnail' => '3.png',
-                            'href' => 'https://1shinkin-hosho.jp/',
+                            'href' => '/digitalbooks/book_shinkinhosho2302g_all/book/',
                             'edition' => '平成31年2月　一部改正',
                         ],
                         [
                             'title' => '保証取扱上の留意事項',
                             'thumbnail' => '4.png',
-                            'href' => 'https://1shinkin-hosho.jp/',
+                            'href' => '/digitalbooks/book_shinkinhosho2302f_all/book/',
                             'edition' => '2020年4月　一部改正',
                         ],
                     ];
@@ -71,7 +71,7 @@
                         [
                             'title' => '消費者ローン<br>代位弁済請求の手続',
                             'thumbnail' => '5.png',
-                            'href' => 'https://1shinkin-hosho.jp/',
+                            'href' => '/digitalbooks/book_shinkinhosho2302a_all/book/',
                             'edition' => '2023年4月3日　第6版',
                         ],
                     ];

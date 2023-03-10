@@ -55,7 +55,6 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card-cover"><p class="card-cover-text">ただいま準備中です。</p></div>
                     </x-card>
                 </div>
                 <div class="margin-vert-20px large-margin-vert-40px">
@@ -89,7 +88,6 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="card-cover"><p class="card-cover-text">ただいま準備中です。</p></div>
                     </x-card>
                 </div>
             </div>
