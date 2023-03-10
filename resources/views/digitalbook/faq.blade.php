@@ -15,7 +15,7 @@
                         [
                             'title' => '消費者ローン・<br>フリーローン',
                             'thumbnail' => '1.png',
-                            'href' => '',
+                            'href' => '/digitalbooks/book_shinkinhosho2303a_all/book/',
                             'edition' => '2023年4月　一部改正',
                         ],
                         [
