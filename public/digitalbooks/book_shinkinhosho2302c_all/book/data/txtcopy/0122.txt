@@ -1,0 +1,1 @@
+[{"id":2,"width":148.55,"height":"9","x":"42.48","y":"28.669","option":0,"text":"\u7b2c7\u7ae0\u4fdd\u8a3c\u95a2\u4fc2\u60c5\u5831\u306e\u7ba1\u7406\u624b\u7d9a"},{"id":4,"width":"60.02","height":"12","x":"279.17","y":"807.412","option":0,"text":"-7-8-"}]
