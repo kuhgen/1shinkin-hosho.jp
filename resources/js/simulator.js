@@ -149,7 +149,8 @@ const Simulator = {
         guaranteeYear: {
             handler(value) {
                 let temp;
-                temp = convertHankaku(value);
+                temp = filterDegitString(value);
+                temp = convertHankaku(temp);
                 this.guaranteeYear = temp;
                 this.validatePeriod();
             },
@@ -157,7 +158,8 @@ const Simulator = {
         guaranteeMonth: {
             handler(value) {
                 let temp;
-                temp = convertHankaku(value);
+                temp = filterDegitString(value);
+                temp = convertHankaku(temp);
                 this.guaranteeMonth = temp;
                 this.validatePeriod();
             },
