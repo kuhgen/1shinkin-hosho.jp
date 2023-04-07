@@ -26,6 +26,23 @@ function convertHankaku(value) {
     }
     return value;
 }
+/**
+ * 0の場合は0を返す。カラ文字列の場合はカラ文字列を返す。先頭の連続した0を削除してカラ文字列の場合は0を返す。
+ */
+function suppressZero(value){
+    if(value === '0'){
+        return '0';
+    }
+    if(value === ''){
+        return '';
+    }
+    let ret = value.replace(/^0+/, '');
+    if(ret === ''){
+        ret = '0';
+    }
+    return ret;
+}
+
 const calculator = new Calculator();
 const smoothscroll = new Smoothscroll();
 
@@ -141,6 +158,7 @@ const Simulator = {
                 let temp;
                 temp = filterDegitString(value);
                 temp = convertHankaku(temp);
+                temp = suppressZero(temp);
                 this.guaranteedAmount = temp;
                 this.validateAmount();
             },
@@ -151,6 +169,7 @@ const Simulator = {
                 let temp;
                 temp = filterDegitString(value);
                 temp = convertHankaku(temp);
+                temp = suppressZero(temp);
                 this.guaranteeYear = temp;
                 this.validatePeriod();
             },
@@ -160,6 +179,7 @@ const Simulator = {
                 let temp;
                 temp = filterDegitString(value);
                 temp = convertHankaku(temp);
+                temp = suppressZero(temp);
                 this.guaranteeMonth = temp;
                 this.validatePeriod();
             },
