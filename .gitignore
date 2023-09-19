@@ -16,3 +16,4 @@ yarn-error.log
 /.vscode
 
 /resources/digitalbooks/*
+!/resources/digitalbooks/.gitkeep
