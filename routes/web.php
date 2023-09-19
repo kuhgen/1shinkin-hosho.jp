@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin;
 use App\Http\Controllers\User;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\File;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -71,4 +72,35 @@ Route::middleware('auth.user:users')->group( function() {
     
 
     Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
+});
+
+
+Route::middleware('auth.user:users')->group( function () {
+    Route::get('/digitalbooks/{path?}/', function (Request $request,$path='') {
+        // index.htmlなどの拡張子が必要
+        
+        if($path===''){
+            abort(404);
+        }
+
+        $rp = resource_path('digitalbooks/' . $path );
+        $ext = File::extension($rp);
+
+        $headers = [];
+        if(File::exists($rp)){
+            if($ext === 'index.html'){
+                $headers = ['Content-Type' => 'text/html'];
+            }
+            if($ext === 'css'){
+                $headers = ['Content-Type' => 'text/css'];
+            }
+            if($ext === 'txt'){
+                $headers = ['Content-Type' => 'text/plain'];
+            }
+            return response()->file($rp, $headers);
+        }else{
+            abort(404);
+        }
+            
+    })->where('path', '.*');
 });
