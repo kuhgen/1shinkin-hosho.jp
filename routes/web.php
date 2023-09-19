@@ -86,6 +86,11 @@ Route::middleware('auth.user:users')->group( function () {
         $rp = resource_path('digitalbooks/' . $path );
         $ext = File::extension($rp);
 
+        // 拡張子がない場合は404
+        if($ext === ''){
+            abort(404);
+        }
+
         $headers = [];
         if(File::exists($rp)){
             if($ext === 'index.html'){
