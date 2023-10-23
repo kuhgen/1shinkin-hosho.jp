@@ -70,6 +70,10 @@ Route::middleware('auth.user:users')->group( function() {
         return view('digitalbook.faq', ['bank_code' => $request->input('bankCode') ]); 
     })->name('digitalbook.faq');
     
+    Route::middleware('auth.user.path')->get('/movie', function( Request $request ){ 
+        return view('movie.index', ['bank_code' => $request->input('bankCode') ]); 
+    })->name('movie.index');
+    
 
     Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 });

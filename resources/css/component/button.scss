@@ -84,6 +84,23 @@
     }
 }
 
+.component-button--fifth{
+    background-color: #EB312A;
+    color: #ffffff;
+    border: solid 2px #EB312A;
+    border-bottom: none;
+    box-shadow: 0px 4px #BA0700;
+    @include media-breakpoint-up(large) {
+        box-shadow: 0px 5px #BA0700;
+    }
+    &:hover,
+    &:active{
+        background-color: #ffffff;
+        color: #EB312A;
+    }
+
+}
+
 .component-button-inner{
     display: flex;
     align-items: center;

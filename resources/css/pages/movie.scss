@@ -1,0 +1,12 @@
+/*
+*/
+.movie-thumbnail{
+    border: solid 1px #b3b3b3;
+    border-radius: 12px;
+    overflow: hidden;
+    @include media-breakpoint-up(large) {
+    }
+}
+.movie-thumbnail img{
+    vertical-align: bottom;
+}
