@@ -17,3 +17,6 @@ yarn-error.log
 
 /resources/digitalbooks/*
 !/resources/digitalbooks/.gitkeep
+
+/public/static_assets/video/*
+!/public/static_assets/video/.gitkeep
