@@ -34,7 +34,7 @@
                         </div>
                         <div class="flex-auto margin-left-auto">
                             <div class="text-right">
-                                <x-button button-type="fifth" href="/static_assets/video/202312hoshoseidokaiseidouga.mp4" download="2023年12月保証制度改正動画"
+                                <x-button button-type="fifth" data-download data-size="61.8MB" data- href="/static_assets/video/202312hoshoseidokaiseidouga.mp4" download="2023年12月保証制度改正動画"
                                     text="ダウンロードする">
                                     <x-slot:after>
                                         <svg class="component-button-icon-svg" xmlns="http://www.w3.org/2000/svg"
