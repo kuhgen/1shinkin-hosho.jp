@@ -74,6 +74,10 @@ Route::middleware('auth.user:users')->group( function() {
         return view('movie.index', ['bank_code' => $request->input('bankCode') ]); 
     })->name('movie.index');
     
+    Route::middleware('auth.user.path')->get('/chatbot', function( Request $request ){ 
+        return view('chatbot.index', ['bank_code' => $request->input('bankCode') ]); 
+    })->name('chatbot.index');
+    
 
     Route::get('logout', [User\LoginController::class, 'logout'])->name('logout');
 });
