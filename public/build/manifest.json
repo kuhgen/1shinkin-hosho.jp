@@ -1,7 +1,26 @@
 {
   "resources/js/app.js": {
-    "file": "assets/app.ac112d99.js",
+    "file": "assets/app.3104156c.js",
     "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_backtop.98815459.js"
+    ]
+  },
+  "resources/js/chatbotApp.js": {
+    "file": "assets/chatbotApp.c8a31899.js",
+    "src": "resources/js/chatbotApp.js",
+    "isEntry": true,
+    "imports": [
+      "_backtop.98815459.js"
+    ]
+  },
+  "_backtop.98815459.js": {
+    "file": "assets/backtop.98815459.js"
+  },
+  "resources/css/chatbotApp.scss": {
+    "file": "assets/chatbotApp.d92ab9e8.css",
+    "src": "resources/css/chatbotApp.scss",
     "isEntry": true
   },
   "resources/css/app.scss": {
@@ -10,7 +29,7 @@
     "isEntry": true
   },
   "resources/css/utility.scss": {
-    "file": "assets/utility.ce779f9b.css",
+    "file": "assets/utility.87165cc9.css",
     "src": "resources/css/utility.scss",
     "isEntry": true
   }

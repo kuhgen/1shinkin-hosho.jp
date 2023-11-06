@@ -1,0 +1,28 @@
+.SITE-header{
+    position: fixed;
+    z-index: 9;
+    width: 100%;
+    height: map-get($map: $header-height, $key: xsmall);
+    background-color: #ffffff;
+    top: 0;
+    left: 0;
+    @include media-breakpoint-up(large) {
+        height: map-get($map: $header-height, $key: large);
+    }
+}
+.SITE-header-container{
+    padding-left: 15px;
+    padding-right: 15px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.SITE-header-identity{
+    width: 140px;
+    margin: 0px 10px;
+    @include media-breakpoint-up(large) {
+        width: 203px;
+        margin: 0px 30px;
+    }
+    
+}

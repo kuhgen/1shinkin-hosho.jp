@@ -1,0 +1,7 @@
+.SITE-wrapper{
+    padding-top: map-get($map: $header-height, $key: xsmall);
+    @include media-breakpoint-up(large) {
+        padding-top: map-get($map: $header-height, $key: large);
+    
+    }
+}

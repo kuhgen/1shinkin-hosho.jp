@@ -1,0 +1,36 @@
+$grid-breakpoints: (
+  xsmall: 0,
+  small: 576px,
+  medium: 768px,
+  large: 992px,
+  xlarge: 1280px,
+) !default;
+
+$site-palette: (
+  primary: #3d46c3,
+  secondary: #767676,
+);
+
+$header-height: (
+  xsmall: 76px,
+  small: 76px,
+  medium: 100px,
+  large: 100px,
+  xlarge: 100px,
+) !default;
+
+$container-width: (
+  xsmall: 320px,
+  small: 540px,
+  medium: 720px,
+  large: 960px,
+  xlarge: 1260px,
+) !default;
+
+$body-font-color: #333333;
+$body-font-family: 'Zen Maru Gothic', sans-serif, "Noto Sans JP", "Yu Gothic", YuGothic, "メイリオ", Meiryo,
+  sans-serif;
+
+$font-family-san-serif: $body-font-family;
+$font-family-serif: "Noto Serif JP", serif;
+$font-family-secondary: "EB Garamond", serif;

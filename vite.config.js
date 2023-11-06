@@ -6,7 +6,7 @@ import vue from "@vitejs/plugin-vue";
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/css/app.scss', 'resources/css/utility.scss', 'resources/js/app.js'],
+            input: ['resources/css/app.scss', 'resources/css/utility.scss', 'resources/js/app.js', 'resources/css/chatbotApp.scss', 'resources/js/chatbotApp.js' ],
             refresh: true,
         }),
         vue(),

@@ -1,0 +1,30 @@
+.component-headerA01{
+}
+
+.component-headerA01-heading{
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    padding-left: 16px;
+    @include media-breakpoint-up(large) {
+        font-size: 32px;
+        padding-left: 28px;
+    }
+}
+.component-headerA01-heading:before{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 5px;
+    height: 1em;
+    top: 0.15em;
+    left: 0;
+    border-radius: 99px;
+    background-color: #F3830A;
+    @include media-breakpoint-up(large) {
+        height: 28px;
+    }
+}
+.component-headerA01--secondary .component-headerA01-heading:before{
+    background-color: #1790D8;
+}
