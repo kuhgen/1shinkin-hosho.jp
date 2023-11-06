@@ -101,6 +101,24 @@
 
 }
 
+.component-button--sixth{
+    background-color: #4AA335;
+    color: #ffffff;
+    border: solid 2px #4AA335;
+    border-bottom: none;
+    box-shadow: 0px 4px #22840A;
+    @include media-breakpoint-up(large) {
+        box-shadow: 0px 5px #22840A;
+    }
+    &:hover,
+    &:active{
+        background-color: #ffffff;
+        color: #4AA335;
+    }
+
+}
+
+
 .component-button-inner{
     display: flex;
     align-items: center;
