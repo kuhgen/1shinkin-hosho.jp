@@ -15,14 +15,14 @@
                         [
                             'title' => '消費者ローン・<br>フリーローン',
                             'thumbnail' => '1.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2303a_all/book/index.html',
-                            'edition' => '2023年4月　一部改正',
+                            'href' => '/digitalbooks/book_shinkinhosho2310g_all/book/index.html',
+                            'edition' => '2023年12月　一部改正',
                         ],
                         [
                             'title' => '住宅ローン',
                             'thumbnail' => '2.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302e_all/book/index.html',
-                            'edition' => '2023年1月　一部改正',
+                            'href' => '/digitalbooks/book_shinkinhosho2310h_all/book/index.html',
+                            'edition' => '2023年12月　一部改正',
                         ],
                         [
                             'title' => '保証料の返戻、<br>保証料・保証残高の登録',

@@ -15,26 +15,26 @@
                         [
                             'title' => '消費者ローン編',
                             'thumbnail' => '1.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302c_all/book/index.html',
-                            'edition' => '2023年4月3日　第29版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310a_all/book/index.html',
+                            'edition' => '2023年12月1日　第30版',
                         ],
                         [
                             'title' => 'フリーローン編',
                             'thumbnail' => '2.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2301a_all/book/index.html',
-                            'edition' => '2022年4月1日　第6版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310b_all/book/index.html',
+                            'edition' => '2023年12月1日　第7版',
                         ],
                         [
                             'title' => '消費者ローン編・<br>フリーローン編　別冊<br>職域ローン編',
                             'thumbnail' => '3.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302d_all/book/index.html',
-                            'edition' => '2023年4月3日　第2版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310c_all/book/index.html',
+                            'edition' => '2023年12月1日　第3版',
                         ],
                         [
                             'title' => '住宅ローン編',
                             'thumbnail' => '4.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302i_all/book/index.html',
-                            'edition' => '2023年4月3日　第15版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310d_all/book/index.html',
+                            'edition' => '2023年12月1日　第16版',
                         ],
                         [
                             'title' => '個人情報取扱編',
@@ -45,14 +45,14 @@
                         [
                             'title' => 'システム編',
                             'thumbnail' => '6.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302j_all/book/index.html',
-                            'edition' => '2023年4月3日　第13版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310e_all/book/index.html',
+                            'edition' => '2023年12月1日　第14版',
                         ],
                         [
                             'title' => 'システム編　別冊<br>搬送・伝送処理編',
                             'thumbnail' => '7.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302h_all/book/index.html',
-                            'edition' => '2023年4月3日　第5版',
+                            'href' => '/digitalbooks/book_shinkinhosho2310f_all/book/index.html',
+                            'edition' => '2023年12月1日　第6版',
                         ],
                     ];
                 @endphp
