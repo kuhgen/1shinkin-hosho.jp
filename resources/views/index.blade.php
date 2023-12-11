@@ -91,7 +91,6 @@
                     </x-card>
                 </div>
             </div>
-            <!--
             <div class="margin-vert-50px large-margin-vert-75px">
                 <x-header-a text="AIチャットサポート" type="fourth"></x-header-a>
                 <div class="margin-vert-20px large-margin-vert-40px">
@@ -129,7 +128,6 @@
                     </x-card>
                 </div>
             </div>
-            -->
             <div class="margin-vert-50px large-margin-vert-75px">
                 <x-header-a text="シミュレーション" type="secondary"></x-header-a>
                 <div class="margin-vert-20px large-margin-vert-40px">
