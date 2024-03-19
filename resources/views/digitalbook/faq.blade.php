@@ -71,8 +71,8 @@
                         [
                             'title' => '消費者ローン<br>代位弁済請求の手続',
                             'thumbnail' => '5.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302a_all/book/index.html',
-                            'edition' => '2023年4月3日　第6版',
+                            'href' => '/digitalbooks/book_shinkinhosho2403a_all/book/index.html',
+                            'edition' => '2024年4月　第7版',
                         ],
                     ];
                 @endphp
@@ -105,7 +105,7 @@
         <div class="margin-vert-60px large-margin-vert-100px margin-top-0px text-center">
             <x-button href="{{ route('index', [ 'bankCode' => $bank_code ] ) }}" text="TOPへ戻る" button-type="quaternary" style="min-width: 0;"></x-button>
         </div>
-        
+
     </div>
 
 </x-app-layout>
