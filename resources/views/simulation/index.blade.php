@@ -19,7 +19,7 @@
 
                 <div class="margin-vert-15px large-margin-vert-30px large-margin-horizon-20px">
 
-                    <div class="large-row-gutter-40px">
+                    <div class="large-row-gutter-0px">
                         <div class="large-col-6of12">
                             <div class="margin-vert-20px large-margin-vert-0px">
                                 <div
@@ -55,12 +55,12 @@
                             <p>（①または②のいずれかをご入力ください）</p>
 
                             <div class="margin-vert-20px large-margin-vert-40px">
-                                <p class=" text-weight-500">① 実行月と最終返済月から保証期間を計算</p>
+                                <p class=" text-weight-500">① 実行年月と最終返済年月から保証期間を計算</p>
                                 <div class="large-margin-left-20px">
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
-                                        <div><span class="large-text-large text-weight-500">実行月</span></div>
-                                        <div class="margin-left-auto"><span class="large-text-small">西暦</span>&ensp;<input type="text"
+                                        <div><span class="large-text-large text-weight-500">実行年月</span></div>
+                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap">西暦</span>&ensp;<input type="text"
                                                 class="large-text-3xlarge text-weight-500 text-center"
                                                 style="width: 4.0em;" v-model="executionYear" inputmode="numeric" v-on:input="resetInputedGuarantee" >
                                             <span
@@ -84,8 +84,8 @@
 
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
-                                        <div><span class="large-text-large text-weight-500">最終返済月</span></div>
-                                        <div class="margin-left-auto"><span class="large-text-small">西暦</span>&ensp;<input type="text"
+                                        <div><span class="large-text-large text-weight-500">最終返済年月</span></div>
+                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap">西暦</span>&ensp;<input type="text"
                                                 class="large-text-3xlarge text-weight-500 text-center"
                                                 style="width: 4.0em;" v-model="lastRepaymentYear" inputmode="numeric" v-on:input="resetInputedGuarantee">
                                             <span
@@ -130,7 +130,7 @@
                                                 class="large-text-medium text-weight-500 margin-horizon-10px large-margin-horizon-15px">年</span>
                                             <input type="text" class="large-text-3xlarge text-weight-500 text-center"
                                                 style="width: 4.0em;" v-model="inputedGuaranteeMonth" inputmode="numeric" v-on:input="resetExecution"><span
-                                                class="large-text-medium text-weight-500 margin-horizon-10px large-margin-horizon-15px">ヶ月</span>
+                                                class="large-text-medium text-weight-500 margin-horizon-10px large-margin-horizon-15px">ヵ月</span>
                                         </div>
                                     </div>
                                     <transition name="fade">
@@ -213,7 +213,7 @@
                         </div>
 
                         <div class="large-col-5of12">
-                            <div class="simulation-result-table" style="max-width: 360px;">
+                            <div class="simulation-result-table margin-top-20px large-margi-top-0px" style="max-width: 360px;">
                                 <div class="simulation-result-table-header">
                                     <h3
                                         class="text-small large-text-xlarge text-center text-weight-500 padding-vert-15px margin-vert-0px">

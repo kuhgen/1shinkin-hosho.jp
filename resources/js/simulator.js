@@ -290,7 +290,7 @@ const Simulator = {
                 this.$data.isValid.guaranteedPeriodByMethod1= false;
                 return;
             }else if( totalMonths > 12*50 ){
-                this.$data.inValidMessage.guaranteedPeriodByMethod1 = '保証期間を50年以下としてください。';
+                this.$data.inValidMessage.guaranteedPeriodByMethod1 = '保証期間を50年以内としてください。';
                 this.$data.isValid.guaranteedPeriodByMethod1= false;
                 return;
             }else if(totalMonths < 12){
@@ -318,6 +318,13 @@ const Simulator = {
             const year = Number(this.$data.inputedGuaranteeYear);
             const month = Number(this.$data.inputedGuaranteeMonth);
             const totalMonths = year*12 + month;
+
+
+            if( !(month < 12)){
+                console.log('ヵ月の入力が不正です');
+                this.$data.isValid.guaranteedPeriodByMethod2= false;
+                return;
+            }
 
             if( totalMonths < 12 || totalMonths > 12*50){
                 console.log('1年0ヵ月～50年0ヵ月の範囲外の期間が入力されました');
