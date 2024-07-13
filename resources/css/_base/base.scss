@@ -52,6 +52,9 @@ input{
     border-radius: 0.5em;
     transition: box-shadow 0.1s linear;
 }
+input.--size-small{
+    padding: 0.5em;
+}
 input:focus{
     color: #212529;
     outline: 0;
