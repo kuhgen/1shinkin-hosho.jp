@@ -216,7 +216,7 @@ const Simulator = {
 
         //保証金額のバリデーション
         validateAmount() {
-            if ( ( 50 <= this.$data.guaranteedAmount && this.$data.guaranteedAmount <= 10000 ) ) {
+            if ( ( 50 <= this.$data.guaranteedAmount && this.$data.guaranteedAmount <= 20000 ) ) {
                 this.$data.isValid.guaranteedAmount = true;
                 return;
             }

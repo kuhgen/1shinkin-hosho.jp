@@ -6,7 +6,7 @@
         <div class="margin-vert-25px large-margin-vert-55px">
             <x-header-a text="住宅ローン保証料シミュレーション（一括払型）"></x-header-a>
             <p class="large-text-xlarge large-margin-vert-40px">保証金額と保証期間を入力し、返済方法を選択のうえ、計算をクリックしてください。<br>
-                住宅ローン各プランの一括払型保証料を試算できます。</p>
+                住宅ローン各プランの一括払型保証料を試算できます。<br><span class="text-xsmall large-text-medium">※つなぎ融資の保証料は試算できません。</span></p>
         </div>
 
         <div class="margin-vert-60px large-margin-vert-100px margin-top-0px" id="calculator">
@@ -35,10 +35,10 @@
 
                                 <transition name="fade">
                                     <div v-if="isValid.guaranteedAmount === false && guaranteedAmount !== null">
-                                        <p style="color: #e22b2b;">50万円～10,000万円の範囲でご入力ください</p>
+                                        <p style="color: #e22b2b;">50万円～20,000万円の範囲でご入力ください</p>
                                     </div>
                                 </transition>
-                                <p class=" margin-vert-0px text-2xsmall large-text-small">※50万円～10,000万円の範囲でご入力ください。
+                                <p class=" margin-vert-0px text-2xsmall large-text-small">※50万円～20,000万円の範囲でご入力ください。
                                 </p>
                             </div>
                         </div>
@@ -60,7 +60,7 @@
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
                                         <div><span class="large-text-large text-weight-500">実行年月</span></div>
-                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap">西暦</span>&ensp;<input type="text"
+                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap text-weight-500">西暦</span>&ensp;<input type="text"
                                                 class="large-text-3xlarge text-weight-500 text-center"
                                                 style="width: 4.0em;" v-model="executionYear" inputmode="numeric" v-on:input="resetInputedGuarantee" >
                                             <span
@@ -85,7 +85,7 @@
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
                                         <div><span class="large-text-large text-weight-500">最終返済年月</span></div>
-                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap">西暦</span>&ensp;<input type="text"
+                                        <div class="margin-left-auto display-flex align-items-center"><span class="large-text-small white-space-nowrap text-weight-500">西暦</span>&ensp;<input type="text"
                                                 class="large-text-3xlarge text-weight-500 text-center"
                                                 style="width: 4.0em;" v-model="lastRepaymentYear" inputmode="numeric" v-on:input="resetInputedGuarantee">
                                             <span
