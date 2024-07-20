@@ -286,7 +286,7 @@ const Simulator = {
             const totalMonths =  (lastRepaymentYear*12 + lastRepaymentMonth) - (executionYear*12 + executionMonth);
 
             if( totalMonths < 0){
-                this.$data.inValidMessage.guaranteedPeriodByMethod1 = '実行月と最終返済月をご確認ください。';
+                this.$data.inValidMessage.guaranteedPeriodByMethod1 = '実行年月と最終返済年月をご確認ください。';
                 this.$data.isValid.guaranteedPeriodByMethod1= false;
                 return;
             }else if( totalMonths > 12*50 ){

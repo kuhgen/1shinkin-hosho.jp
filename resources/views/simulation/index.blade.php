@@ -35,7 +35,7 @@
 
                                 <transition name="fade">
                                     <div v-if="isValid.guaranteedAmount === false && guaranteedAmount !== null">
-                                        <p style="color: #e22b2b;">50万円～20,000万円の範囲でご入力ください</p>
+                                        <p style="color: #e22b2b;">50万円～20,000万円の範囲でご入力ください。</p>
                                     </div>
                                 </transition>
                                 <p class=" margin-vert-0px text-2xsmall large-text-small">※50万円～20,000万円の範囲でご入力ください。
@@ -52,10 +52,10 @@
                                 </div>
                             </div>
 
-                            <p>（①または②のいずれかをご入力ください）</p>
+                            <p class="large-text-xlarge ">①または②のいずれかをご入力ください。</p>
 
                             <div class="margin-vert-20px large-margin-vert-40px">
-                                <p class=" text-weight-500">① 実行年月と最終返済年月から保証期間を計算</p>
+                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">①</span> 実行年月と最終返済年月から保証期間を計算</p>
                                 <div class="large-margin-left-20px">
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
@@ -118,7 +118,7 @@
 
 
                             <div class="margin-vert-20px large-margin-vert-40px">
-                                <p class=" text-weight-500">② 保証期間を直接入力</p>
+                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">②</span> 保証期間を直接入力</p>
                                 <div class="large-margin-left-20px">
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
@@ -200,9 +200,16 @@
                                                 <div class="simulation-result-table-row">
                                                     <span class="simulation-result-table-row-head"><span
                                                             class="text-xsmall large-text-xlarge text-weight-500">@{{ item.plan }}</span></span>
-                                                    <span class="simulation-result-table-row-data"><span
-                                                            class="text-2xlarge large-text-8xlarge text-weight-600">@{{ item.fee }}</span><span
-                                                            class="text-xsmall large-text-xlarge text-weight-500 margin-horizon-10px">円</span></span>
+                                                    <span class="simulation-result-table-row-data">
+                                                        <template v-if="item.plan === '住宅プランE' && calculatedGuaranteedAmount > 10000">
+                                                            <div class="text-xsmall large-text-large text-weight-500 margin-horizon-10px margin-top-10px margin-bottom-10px">シミュレーション対象外</div>
+                                                        </template>
+                                                        <template v-else>
+                                                            <span
+                                                                class="text-2xlarge large-text-8xlarge text-weight-600">@{{ item.fee }}</span><span
+                                                                class="text-xsmall large-text-xlarge text-weight-500 margin-horizon-10px">円</span>
+                                                            </span>
+                                                        </template>
                                                 </div>
                                             </template>
                                         </div>
@@ -213,7 +220,7 @@
                         </div>
 
                         <div class="large-col-5of12">
-                            <div class="simulation-result-table margin-top-20px large-margi-top-0px" style="max-width: 360px;">
+                            <div class="simulation-result-table margin-top-20px large-margin-top-0px" style="max-width: 360px;">
                                 <div class="simulation-result-table-header">
                                     <h3
                                         class="text-small large-text-xlarge text-center text-weight-500 padding-vert-15px margin-vert-0px">
@@ -253,7 +260,8 @@
                         </div>
                     </div>
 
-                    <p class="text-center text-2xsmall large-text-small">※適用プランの判定方法は保証業務取扱要領（住宅ローン編）をご確認ください。</p>
+                    <p class="text-center text-2xsmall large-text-small">※適用プランの判定方法は保証業務取扱要領（住宅ローン編）をご確認ください。<br>
+                        ※借入条件に入力した保証金額が10,000万円を超える場合は、住宅プランEに「シミュレーション対象外」と表示します。</p>
                 </div>
                 <div class="margin-vert-30px large-margin-vert-40px text-center">
                     <x-button element='button' text="リセット" button-type="tertiary" v-on:click="reset"></x-button>

@@ -1,6 +1,6 @@
 {
   "resources/js/app.js": {
-    "file": "assets/app.24f47442.js",
+    "file": "assets/app.96b3656f.js",
     "src": "resources/js/app.js",
     "isEntry": true,
     "imports": [
@@ -29,7 +29,7 @@
     "isEntry": true
   },
   "resources/css/utility.scss": {
-    "file": "assets/utility.87165cc9.css",
+    "file": "assets/utility.58e2d50a.css",
     "src": "resources/css/utility.scss",
     "isEntry": true
   }
