@@ -55,7 +55,7 @@
                             <p class="large-text-xlarge ">①または②のいずれかをご入力ください。</p>
 
                             <div class="margin-vert-20px large-margin-vert-40px">
-                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">①</span> 実行年月と最終返済年月から保証期間を計算</p>
+                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">❶</span> 実行年月と最終返済年月から保証期間を計算</p>
                                 <div class="large-margin-left-20px">
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
@@ -118,7 +118,7 @@
 
 
                             <div class="margin-vert-20px large-margin-vert-40px">
-                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">②</span> 保証期間を直接入力</p>
+                                <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">❷</span> 保証期間を直接入力</p>
                                 <div class="large-margin-left-20px">
                                     <div
                                         class="display-flex align-items-center margin-vert-15px large-margin-vert-20px margin-top-0px ">
@@ -260,8 +260,9 @@
                         </div>
                     </div>
 
-                    <p class="text-center text-2xsmall large-text-small">※適用プランの判定方法は保証業務取扱要領（住宅ローン編）をご確認ください。<br>
-                        ※借入条件に入力した保証金額が10,000万円を超える場合は、住宅プランEに「シミュレーション対象外」と表示します。</p>
+                    <p class="text-center text-2xsmall large-text-small">※借入条件に入力した保証金額が10,000万円を超える場合は、住宅プランEに「シミュレーション対象外」と表示します。<br>
+                        ※適用プランの判定方法は保証業務取扱要領（住宅ローン編）をご確認ください。
+                    </p>
                 </div>
                 <div class="margin-vert-30px large-margin-vert-40px text-center">
                     <x-button element='button' text="リセット" button-type="tertiary" v-on:click="reset"></x-button>
