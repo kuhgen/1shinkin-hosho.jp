@@ -52,7 +52,7 @@
                                 </div>
                             </div>
 
-                            <p class="large-text-xlarge ">①または②のいずれかをご入力ください。</p>
+                            <p class="large-text-xlarge "><span class="text-color-f3830a large-text-large">❶</span>または<span class="text-color-f3830a large-text-large">❷</span>のいずれかをご入力ください。</p>
 
                             <div class="margin-vert-20px large-margin-vert-40px">
                                 <p class=" text-weight-500"><span class="text-color-f3830a large-text-large">❶</span> 実行年月と最終返済年月から保証期間を計算</p>
