@@ -1,7 +1,7 @@
 <x-app-layout>
-    
+
     <x-slot name="title">保証業務取扱要領</x-slot>
-    
+
     <div class="container">
 
         <div class="margin-vert-25px large-margin-vert-50px">
@@ -15,14 +15,14 @@
                         [
                             'title' => '消費者ローン編',
                             'thumbnail' => '1.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2310a_all/book/index.html',
-                            'edition' => '2023年12月1日　第30版',
+                            'href' => '/digitalbooks/book_shinkinhosho2408a_all/book/index.html',
+                            'edition' => '2024年9月2日　第31版',
                         ],
                         [
                             'title' => 'フリーローン編',
                             'thumbnail' => '2.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2310b_all/book/index.html',
-                            'edition' => '2023年12月1日　第7版',
+                            'href' => '/digitalbooks/book_shinkinhosho2408b_all/book/index.html',
+                            'edition' => '2024年9月2日　第8版',
                         ],
                         [
                             'title' => '消費者ローン編・<br>フリーローン編　別冊<br>職域ローン編',
@@ -33,8 +33,14 @@
                         [
                             'title' => '住宅ローン編',
                             'thumbnail' => '4.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2310d_all/book/index.html',
-                            'edition' => '2023年12月1日　第16版',
+                            'href' => '/digitalbooks/book_shinkinhosho2408c_all/book/index.html',
+                            'edition' => '2024年9月2日　第17版',
+                        ],
+                        [
+                            'title' => '住宅ローン編　別冊　<br>つなぎ融資編',
+                            'thumbnail' => '8.png',
+                            'href' => '/digitalbooks/book_shinkinhosho2408d_all/book/index.html',
+                            'edition' => '2024年9月2日　第11版',
                         ],
                         [
                             'title' => '個人情報取扱編',
@@ -60,7 +66,7 @@
                     <div class="col-12of12 large-col-6of12 margin-vert-20px large-margin-vert-40px margin-top-0px">
                         <x-card element='anchor' href="{{ $book['href'] }}" target="_blank">
                             <div class="display-flex">
-                                <div class="margin-right-20px large-margin-right-40px"><span 
+                                <div class="margin-right-20px large-margin-right-40px"><span
                                         class="digitalbook-thumbnail"><img
                                             src="/static_assets/images/digitalbook/guideline/{{ $book['thumbnail'] }}"
                                             alt="" srcset="" class="img-responsive"></span></div>
