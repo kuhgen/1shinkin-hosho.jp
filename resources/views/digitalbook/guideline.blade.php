@@ -31,6 +31,12 @@
                             'edition' => '2023年12月1日　第3版',
                         ],
                         [
+                            'title' => '災害対応編',
+                            'thumbnail' => 'book_shinkinhosho2410a_all.png',
+                            'href' => '/digitalbooks/book_shinkinhosho2410a_all/book/index.html',
+                            'edition' => '2024年10月15日　第1版',
+                        ],
+                        [
                             'title' => '住宅ローン編',
                             'thumbnail' => '4.png',
                             'href' => '/digitalbooks/book_shinkinhosho2408c_all/book/index.html',
