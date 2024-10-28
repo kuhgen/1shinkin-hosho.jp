@@ -49,12 +49,6 @@
                             'edition' => '2024年9月2日　第11版',
                         ],
                         [
-                            'title' => '個人情報取扱編',
-                            'thumbnail' => '5.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2302b_all/book/index.html',
-                            'edition' => '2023年4月3日　第6版',
-                        ],
-                        [
                             'title' => 'システム編',
                             'thumbnail' => '6.png',
                             'href' => '/digitalbooks/book_shinkinhosho2310e_all/book/index.html',
@@ -65,6 +59,12 @@
                             'thumbnail' => '7.png',
                             'href' => '/digitalbooks/book_shinkinhosho2310f_all/book/index.html',
                             'edition' => '2023年12月1日　第6版',
+                        ],
+                        [
+                            'title' => '個人情報取扱編',
+                            'thumbnail' => '5.png',
+                            'href' => '/digitalbooks/book_shinkinhosho2302b_all/book/index.html',
+                            'edition' => '2023年4月3日　第6版',
                         ],
                     ];
                 @endphp
