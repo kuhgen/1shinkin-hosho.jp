@@ -51,7 +51,7 @@
                         [
                             'title' => 'システム編',
                             'thumbnail' => '6.png',
-                            'href' => '/digitalbooks/book_shinkinhosho2310e_all/book/index.html',
+                            'href' => '/digitalbooks/book_shinkinhosho2311a_all/book/index.html',
                             'edition' => '2023年12月1日　第14版',
                         ],
                         [
