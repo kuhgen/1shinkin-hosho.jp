@@ -52,7 +52,7 @@
                             'title' => 'システム編',
                             'thumbnail' => '6.png',
                             'href' => '/digitalbooks/book_shinkinhosho2311a_all/book/index.html',
-                            'edition' => '2023年12月1日　第14版',
+                            'edition' => '2024年12月2日　第15版',
                         ],
                         [
                             'title' => 'システム編　別冊<br>搬送・伝送処理編',
