@@ -1,66 +1,74 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## 各種情報
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+### 本番環境
+URL） https://1shinkin-hosho.jp/
+サーバーパス） /home/shinkin-hosho/www/1shinkin-hosho.jp/prod  
+ブランチ名） master
 
-## About Laravel
+### ステージング環境
+URL） https://stg.1shinkin-hosho.jp/
+サーバーパス） /home/shinkin-hosho/www/1shinkin-hosho.jp/stg  
+ブランチ名） dev
+ベーシック認証） 1shinkin: hosho
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 管理画面情報
+URL） {サイトURL}/admin/
+アカウント: パスワード） 1shinkin: hosho
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## サーバーへの反映方法
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+SSHでサーバーにログインし、該当のディレクトリへ移動し、対応するブランチ（master, dev）からgit pull をして反映します。
+デジタルブック（resources/digitalbooks）はデータが重く、外部会社から提供されるデータのためgit管理対象外としFTPでアップロードしています。
+フロントエンドのビルドファイル（/public/build）はローカルでビルドします。
+git管理対象外のファイルはFTPソフトを使ってアップロードします。
 
-## Learning Laravel
+※あくまで現状の反映方法であり今後は他の方法など検討いただいて問題ありません。  
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## フロントエンドの開発
+ローカルサーバーの起動
+```
+$ npm run dev
+```
+アセットファイルのビルド
+```
+$ npm run build
+```
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ステージング環境へ反映する場合
+※本番環境の場合もディレクトリ、ブランチが違いますが同様の対応をおこないます。
 
-## Laravel Sponsors
+SSHでサーバーにログインする
+```
+$ ssh shinkin-hosho@shinkin-hosho.sakura.ne.jp
+shinkin-hosho@shinkin-hosho.sakura.ne.jp's password: サーバーパスワードを入力
+```
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+ステージング環境のディレクトリへ移動
+```
+$ cd /home/shinkin-hosho/www/1shinkin-hosho.jp/stg
+```
 
-### Premium Partners
+ステージング環境のルートディレクトリへ移動後devブランチを選択
+```
+$ git branch
+* stg
+```
+リモートのstgブランチからプル
+```
+$ git pull
+```
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
 
-## Contributing
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 案件概要
+一般には非公開のサイトで、信金保証が全国の信用金庫にユーザーIDとパスワードを発行し、閲覧できるようになるサイトです。
 
-## Code of Conduct
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 仕様
+ログインするとすべてのページでURLに?bankCode={金融コード}が付与されます。
+ユーザIDとパスワードは初期構築時にルールに基づいて一括で発行し必要があればパスワードを確認・変更することが出来るようになっています。
 
-## Security Vulnerabilities
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## その他
