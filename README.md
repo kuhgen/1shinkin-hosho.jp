@@ -1,18 +1,18 @@
 ## 各種情報
 
 ### 本番環境
-URL） https://1shinkin-hosho.jp/
+URL） https://1shinkin-hosho.jp/  
 サーバーパス） /home/shinkin-hosho/www/1shinkin-hosho.jp/prod  
-ブランチ名） master
+ブランチ名） master  
 
 ### ステージング環境
-URL） https://stg.1shinkin-hosho.jp/
+URL） https://stg.1shinkin-hosho.jp/  
 サーバーパス） /home/shinkin-hosho/www/1shinkin-hosho.jp/stg  
-ブランチ名） dev
+ブランチ名） dev  
 ベーシック認証） 1shinkin: hosho
 
 ### 管理画面情報
-URL） {サイトURL}/admin/
+URL） {サイトURL}/admin/  
 アカウント: パスワード） 1shinkin: hosho
 
 ## サーバーへの反映方法
